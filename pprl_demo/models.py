@@ -4,8 +4,8 @@ from typing import Set, List
 class PatientTokens(BaseModel):
     id: str
     
-    # Cryptographic Bloom Filter (Base64 encoded CLK)
-    cbf: str
+    # Semantic Vector Embedding (16-D float list)
+    cbf: List[float]
 
 class LinkageRequest(BaseModel):
     """

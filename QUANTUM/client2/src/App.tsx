@@ -11,8 +11,6 @@ import DashboardPage from "./pages/DashboardPage";
 import ChatPage from "./pages/ChatPage";
 import AttacksPage from "./pages/AttacksPage";
 import KeysPage from "./pages/KeysPage";
-import BenchmarksPage from "./pages/BenchmarksPage";
-import DatasetPage from "./pages/DatasetPage";
 import AboutPage from "./pages/AboutPage";
 import VaultPage from "./pages/VaultPage";
 import DiscoveryPage from "./pages/DiscoveryPage";
@@ -34,8 +32,6 @@ function AppRoutes() {
           <Route path="/chat" element={<ChatPage />} />
           <Route path="/attacks" element={<AttacksPage />} />
           <Route path="/keys" element={<KeysPage />} />
-          <Route path="/benchmarks" element={<BenchmarksPage />} />
-          <Route path="/dataset" element={<DatasetPage />} />
           <Route path="/discovery" element={<DiscoveryPage />} />
           <Route path="/vault" element={<VaultPage />} />
           <Route path="/about" element={<AboutPage />} />

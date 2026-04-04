@@ -153,6 +153,31 @@ export default function AboutPage() {
           </div>
         </div>
 
+        {/* Federated Matchmaker */}
+        <div className="mb-20">
+          <h2 className="text-2xl font-bold font-display text-center mb-10">Zero-Trust Semantic AI (PPRL)</h2>
+          <div className="grid sm:grid-cols-2 gap-4">
+            <GlassCard hover className="h-full">
+              <h3 className="font-display font-bold mb-3 text-cyber-green">Federated Edge Tokenization</h3>
+              <p className="text-sm text-muted-foreground">
+                Raw demographic PII never leaves the hospital edge node. Records are tokenized using a Semantic Denoising Autoencoder (SDAE) into anonymous 16-Dimensional hyperspherical coordinates. The SDAE natively resists column-drops and typos through dynamic Field-Drop Augmentation.
+              </p>
+            </GlassCard>
+            <GlassCard hover className="h-full">
+              <h3 className="font-display font-bold mb-3 text-cyber-blue">Matchmaker Proxy</h3>
+              <p className="text-sm text-muted-foreground">
+                The centralized Python Hub (Matchmaker) remains architecturally stateless. It simply routes incoming dense AI vectors to available PyTorch nodes across the federated network.
+              </p>
+            </GlassCard>
+            <GlassCard hover className="h-full sm:col-span-2 text-center">
+              <h3 className="font-display font-bold mb-3 text-cyber-purple">Continuous Zero-Knowledge Linking</h3>
+              <p className="text-sm text-muted-foreground">
+                Cosine Similarities between vectors are computed purely algorithmically. If the similarity passes a robust &gt;85% threshold, records are linked automatically while the math intrinsically proves the patient identities are identical, without ever exposing the underlying demographic keys.
+              </p>
+            </GlassCard>
+          </div>
+        </div>
+
         {/* Technology Stack */}
         <div className="mb-20">
           <h2 className="text-2xl font-bold font-display text-center mb-10">Technology Stack</h2>
@@ -163,8 +188,10 @@ export default function AboutPage() {
                 { label: "Digital Signatures", value: "Ed25519 + ML-DSA-87 (Dilithium)" },
                 { label: "Symmetric Encryption", value: "AES-256-GCM" },
                 { label: "Key Derivation", value: "HKDF-SHA256" },
+                { label: "Federated Matchmaker", value: "Semantic Denoising Autoencoder (SDAE)" },
+                { label: "AI Framework", value: "PyTorch + Scikit-Learn TF-IDF" },
                 { label: "Frontend", value: "React + TypeScript + Tailwind CSS" },
-                { label: "Backend", value: "Node.js (untrusted relay server)" },
+                { label: "Backend", value: "FastAPI Edge Nodes + Node.js Kyber Relay" },
                 { label: "Standards", value: "NIST FIPS 203 (ML-KEM), FIPS 204 (ML-DSA)" },
                 { label: "Replay Protection", value: "Monotonic counter per session" },
               ].map((t) => (

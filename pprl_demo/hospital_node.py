@@ -1,14 +1,12 @@
-import base64
-import json
-from typing import List, Dict, Any
-
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
-import anonlink
-from clkhash.schema import from_json_dict
-from clkhash.clk import generate_clks
+from pydantic import BaseModel
+from typing import List, Dict, Any
+import torch
+import joblib
 
-from models import PatientTokens, EvaluateQueryRequest, MatchResult, MatchPair
+# Import our AI Brain
+from federated_transformation import PatientEncoder
 
 app = FastAPI(title="Hospital Edge Node")
 
@@ -19,135 +17,113 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-SECRET = "demo-shared-secret-change-me"
+# ---------------------------------------------------------
+# 1. INITIALIZE THE EDGE NODE AI
+# ---------------------------------------------------------
+try:
+    vectorizer = joblib.load('vectorizer.pkl')
+    # We use 400 features and 16 dimensions as defined in our architecture
+    global_model = PatientEncoder(input_size=400, embedding_size=16)
+    global_model.load_state_dict(torch.load('global_model.pth'))
+    global_model.eval() 
+    print("✅ Node successfully loaded the Federated AI Transformation Model.")
+except Exception as e:
+    print(f"⚠️ WARNING: AI Model not found ({e}). Run federated_transformation.py first!")
 
-# In-memory database for the federated PPRL session (stateless / zero-trust)
+# In-memory database for the federated PPRL session
 LOCAL_RECORDS: List[Dict[str, Any]] = []
 
-# Define a fully compliant clkhash v1 linkage schema
-SCHEMA_DICT = {
-    "version": 1,
-    "clkConfig": {
-        "l": 1024,
-        "k": 20,
-        "kdf": {"type": "HKDF", "hash": "SHA256"},
-        "hash": {"type": "doubleHash"}
-    },
-    "features": [
-        {"identifier": "FIRST", "format": {"type": "string", "case": "upper"}, "hashing": {"ngram": 2}},
-        {"identifier": "LAST", "format": {"type": "string", "case": "upper"}, "hashing": {"ngram": 2}},
-        {"identifier": "BIRTHDATE", "format": {"type": "string"}, "hashing": {"ngram": 2}},
-        {"identifier": "ZIP", "format": {"type": "string"}, "hashing": {"ngram": 2}}
-    ]
-}
-schema = from_json_dict(SCHEMA_DICT)
+# ---------------------------------------------------------
+# 2. DATA MODELS (PYDANTIC)
+# ---------------------------------------------------------
+class PatientTokens(BaseModel):
+    id: str
+    cbf: List[float] 
 
+class EvaluateQueryRequest(BaseModel):
+    query: List[PatientTokens]
+
+class MatchPair(BaseModel):
+    id_a: str
+    id_b: str
+    score: float
+
+class MatchResult(BaseModel):
+    matches: List[MatchPair]
+
+# ---------------------------------------------------------
+# 3. FASTAPI ENDPOINTS
+# ---------------------------------------------------------
 @app.post("/tokenize", response_model=List[PatientTokens])
 def process_tokenize(records: List[Dict[str, Any]]):
-    """
-    Ingests raw patient PII, returns Cryptographic Bloom Filters (CBFs),
-    and populates the local in-memory store for future federated queries.
-    """
     global LOCAL_RECORDS
     LOCAL_RECORDS = records
-    print(f"\n[NODE STORAGE] In-memory LOCAL_STORE updated. Storing {len(records)} raw records for this session.")
+    print(f"\n[NODE STORAGE] Storing {len(records)} raw records in RAM.")
     
     tokenized_results = []
-    
-    # Prepare data for clkhash (list of tuples matching schema)
-    pii_data = []
-    patient_ids = []
     
     for row in records:
         pid = str(row.get("patient_id", row.get("Id", "")))
         if not pid:
             continue
             
-        patient_ids.append(pid)
-        # Extract fields matching our schema. Uppercase names to match schema requirements.
-        pii_data.append((
-            str(row.get("FIRST", "")).upper(),
-            str(row.get("LAST", "")).upper(),
-            str(row.get("BIRTHDATE", "")),
-            str(row.get("ZIP", "00000"))[:5]
-        ))
-
-    if not pii_data:
-        return []
-
-    # Generate CLKs (Cryptographic Linkage Keys)
-    # clkhash 0.18 prefers a single secret string for key derivation.
-    clks = generate_clks(pii_data, schema, SECRET)
-    
-    # Pack into response model with Base64 encoding for the bitsets
-    for pid, clk in zip(patient_ids, clks):
-        tokenized_results.append(PatientTokens(
-            id=pid,
-            cbf=base64.b64encode(clk).decode("utf-8")
-        ))
-
-    print(f"[NODE TOKENIZE] Local tokenization complete for {len(tokenized_results)} records.")
+        # THE FIX: This is strictly inside the loop for EACH patient
+        clean_string = f"{row.get('FIRST', '')} {row.get('LAST', '')} {row.get('BIRTHDATE', '')} {row.get('ZIP', '')}".lower()
+        
+        base_vector = vectorizer.transform([clean_string]).toarray()
+        tensor_data = torch.tensor(base_vector, dtype=torch.float32)
+        
+        with torch.no_grad():
+            embedding, _ = global_model(tensor_data)
+            
+        vector_list = embedding[0].tolist()
+        
+        tokenized_results.append(PatientTokens(id=pid, cbf=vector_list))
+        
     return tokenized_results
 
 @app.post("/evaluate-query", response_model=MatchResult)
 def evaluate_query(request: EvaluateQueryRequest):
-    """
-    Simulates Federated Local Computation.
-    Ingests an external CBF query (from Node A via Matchmaker) and 
-    compares it against its own local dataset.
-    """
-    print(f"\n[FEDERATED EVALUATOR] Evaluating federated query locally (Query Size: {len(request.query)})")
+    print(f"\n[FEDERATED EVALUATOR] Evaluating query against local RAM.")
     
-    if not LOCAL_RECORDS:
-        print("[FEDERATED EVALUATOR] Warning: No local records found in RAM (Stateless/Session Expired?)")
-        return MatchResult(matches=[])
-        
-    if not request.query:
-        return MatchResult(matches=[])
-
-    # 1. Generate CBFs for own local records from the in-memory RAM store
-    pii_data = []
+    local_vectors = []
     patient_ids = []
+    
+    # 1. Generate local semantic embeddings
     for row in LOCAL_RECORDS:
         pid = str(row.get("patient_id", row.get("Id", "")))
         if not pid: continue
         patient_ids.append(pid)
-        pii_data.append((
-            str(row.get("FIRST", "")).upper(),
-            str(row.get("LAST", "")).upper(),
-            str(row.get("BIRTHDATE", "")),
-            str(row.get("ZIP", "00000"))[:5]
-        ))
-    
-    local_clks = generate_clks(pii_data, schema, SECRET)
-    
-    # 2. Decode incoming query from Base64
-    external_cbfs = [base64.b64decode(p.cbf) for p in request.query]
-    
-    # 3. Find matches using anonlink
-    try:
-        # Threshold 0.85
-        results = anonlink.candidate_generation.find_candidate_pairs(
-            [external_cbfs, local_clks],
-            anonlink.similarities.dice_coefficient,
-            0.85
-        )
         
-        similarities, dataset_indices, record_indices = results
-        indices_ext = record_indices[0]
-        indices_local = record_indices[1]
+        clean_string = f"{row.get('FIRST', '')} {row.get('LAST', '')} {row.get('BIRTHDATE', '')} {row.get('ZIP', '')}".lower()
+        base_vector = vectorizer.transform([clean_string]).toarray()
+        tensor_data = torch.tensor(base_vector, dtype=torch.float32)
         
-        matches = []
-        for sim, idx_ext, idx_local in zip(similarities, indices_ext, indices_local):
-            matches.append(MatchPair(
-                id_a=request.query[idx_ext].id,
-                id_b=patient_ids[idx_local],
-                score=float(sim * 100)
-            ))
+        with torch.no_grad():
+            embedding, _ = global_model(tensor_data)
+            local_vectors.append(embedding[0])
             
-        print(f"[FEDERATED EVALUATOR] Local comparison complete. Found {len(matches)} matches.")
-        return MatchResult(matches=matches)
+    matches = []
+    
+    # 2. Compare incoming vectors against local dataset
+    for external_patient in request.query:
+        ext_tensor = torch.tensor(external_patient.cbf, dtype=torch.float32)
+        # Mean-Centering
+        ext_tensor_centered = ext_tensor - ext_tensor.mean()
+        ext_tensor_centered = ext_tensor_centered.unsqueeze(0)
         
-    except Exception as e:
-        print(f"[FEDERATED EVALUATOR] ERROR during local matching: {e}")
-        return MatchResult(matches=[])
+        for i, local_vec in enumerate(local_vectors):
+            loc_tensor_centered = local_vec - local_vec.mean()
+            loc_tensor_centered = loc_tensor_centered.unsqueeze(0)
+            
+            sim_score = torch.cosine_similarity(ext_tensor_centered, loc_tensor_centered)
+            val = float(sim_score.item())
+            
+            if val > 0.90:
+                matches.append(MatchPair(
+                    id_a=external_patient.id,
+                    id_b=patient_ids[i],
+                    score=val * 100.0 
+                ))
+                
+    return MatchResult(matches=matches)

@@ -47,7 +47,7 @@ export default function DashboardPage() {
     { label: "New Message", icon: Send, to: "/chat", color: "bg-cyber-blue/10 text-cyber-blue hover:bg-cyber-blue/20" },
     { label: "View Keys", icon: Key, to: "/keys", color: "bg-cyber-purple/10 text-cyber-purple hover:bg-cyber-purple/20" },
     { label: "Run Attack Sim", icon: Swords, to: "/attacks", color: "bg-cyber-red/10 text-cyber-red hover:bg-cyber-red/20" },
-    { label: "Benchmarks", icon: Zap, to: "/benchmarks", color: "bg-cyber-orange/10 text-cyber-orange hover:bg-cyber-orange/20" },
+    { label: "Discovery", icon: Activity, to: "/discovery", color: "bg-cyber-orange/10 text-cyber-orange hover:bg-cyber-orange/20" },
   ];
 
   const securityScore = Math.min(100, 30 + state.stats.messagesSent * 5 + state.stats.attacksBlocked * 10);

@@ -10,8 +10,6 @@ const links = [
   { to: "/chat", label: "Chat", icon: MessageSquare },
   { to: "/attacks", label: "Attacks", icon: Swords },
   { to: "/keys", label: "Keys", icon: Key },
-  { to: "/benchmarks", label: "Benchmarks", icon: Timer },
-  { to: "/dataset", label: "Dataset", icon: Database },
   { to: "/discovery", label: "Patient Discovery", icon: Search },
   { to: "/vault", label: "Secure Vault", icon: Archive },
   { to: "/about", label: "About", icon: Info },

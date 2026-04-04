@@ -1,0 +1,3502 @@
+[
+  {
+    "patient_id": "rec-561-dup-0",
+    "FIRST": "ELTON",
+    "LAST": "",
+    "BIRTHDATE": "19651013",
+    "ZIP": "3212"
+  },
+  {
+    "patient_id": "rec-2642-dup-0",
+    "FIRST": "MITCHELL",
+    "LAST": "MAXON",
+    "BIRTHDATE": "19390212",
+    "ZIP": "3355"
+  },
+  {
+    "patient_id": "rec-608-dup-0",
+    "FIRST": "",
+    "LAST": "WHITE",
+    "BIRTHDATE": "19620216",
+    "ZIP": "3159"
+  },
+  {
+    "patient_id": "rec-3239-dup-0",
+    "FIRST": "ELK I",
+    "LAST": "MENZIES",
+    "BIRTHDATE": "19980624",
+    "ZIP": "2585"
+  },
+  {
+    "patient_id": "rec-2886-dup-0",
+    "FIRST": "",
+    "LAST": "GARANGGAR",
+    "BIRTHDATE": "19921016",
+    "ZIP": "2342"
+  },
+  {
+    "patient_id": "rec-4285-dup-0",
+    "FIRST": "SOPHIE",
+    "LAST": "MANSON",
+    "BIRTHDATE": "19510201",
+    "ZIP": "3465"
+  },
+  {
+    "patient_id": "rec-929-dup-0",
+    "FIRST": "MADISON",
+    "LAST": "MORRISON",
+    "BIRTHDATE": "19481214",
+    "ZIP": "3021"
+  },
+  {
+    "patient_id": "rec-4833-dup-0",
+    "FIRST": "JAYED",
+    "LAST": "MILLAR",
+    "BIRTHDATE": "19340731",
+    "ZIP": "6014"
+  },
+  {
+    "patient_id": "rec-717-dup-0",
+    "FIRST": "JOSHUA",
+    "LAST": "RAWARD",
+    "BIRTHDATE": "",
+    "ZIP": "4718"
+  },
+  {
+    "patient_id": "rec-3984-dup-0",
+    "FIRST": "DAVID",
+    "LAST": "SETTE",
+    "BIRTHDATE": "19950603",
+    "ZIP": "2213"
+  },
+  {
+    "patient_id": "rec-3138-dup-0",
+    "FIRST": "JACOB",
+    "LAST": "DELFOS",
+    "BIRTHDATE": "19510208",
+    "ZIP": "4557"
+  },
+  {
+    "patient_id": "rec-1424-dup-0",
+    "FIRST": "BRAIDEN",
+    "LAST": "HERING",
+    "BIRTHDATE": "19240408",
+    "ZIP": "3016"
+  },
+  {
+    "patient_id": "rec-825-dup-0",
+    "FIRST": "MIA",
+    "LAST": "WNITE",
+    "BIRTHDATE": "19130418",
+    "ZIP": "2765"
+  },
+  {
+    "patient_id": "rec-520-dup-0",
+    "FIRST": "NICHOLAS",
+    "LAST": "MCNEILL",
+    "BIRTHDATE": "19800829",
+    "ZIP": "6019"
+  },
+  {
+    "patient_id": "rec-3868-dup-0",
+    "FIRST": "RYBAK",
+    "LAST": "JASSIM",
+    "BIRTHDATE": "19840706",
+    "ZIP": "2218"
+  },
+  {
+    "patient_id": "rec-147-dup-0",
+    "FIRST": "CASSANDRA",
+    "LAST": "LOCK",
+    "BIRTHDATE": "19371206",
+    "ZIP": "6153"
+  },
+  {
+    "patient_id": "rec-919-dup-0",
+    "FIRST": "ILAM",
+    "LAST": "TSCHITRPIG",
+    "BIRTHDATE": "19970528",
+    "ZIP": "2221"
+  },
+  {
+    "patient_id": "rec-3156-dup-0",
+    "FIRST": "ADAM",
+    "LAST": "EWALD",
+    "BIRTHDATE": "19180203",
+    "ZIP": "5902"
+  },
+  {
+    "patient_id": "rec-1026-dup-0",
+    "FIRST": "LOCHLAN",
+    "LAST": "WEAVER",
+    "BIRTHDATE": "19990511",
+    "ZIP": "3197"
+  },
+  {
+    "patient_id": "rec-3272-dup-0",
+    "FIRST": "ZARA",
+    "LAST": "WHITE",
+    "BIRTHDATE": "19320621",
+    "ZIP": "4300"
+  },
+  {
+    "patient_id": "rec-4342-dup-0",
+    "FIRST": "",
+    "LAST": "GRUBB",
+    "BIRTHDATE": "19341211",
+    "ZIP": "6539"
+  },
+  {
+    "patient_id": "rec-4788-dup-0",
+    "FIRST": "SHANAYE",
+    "LAST": "AVERATS",
+    "BIRTHDATE": "19340625",
+    "ZIP": "3175"
+  },
+  {
+    "patient_id": "rec-3978-dup-0",
+    "FIRST": "",
+    "LAST": "BABIC",
+    "BIRTHDATE": "19450493",
+    "ZIP": "4060"
+  },
+  {
+    "patient_id": "rec-2440-dup-0",
+    "FIRST": "AMY",
+    "LAST": "GREEN",
+    "BIRTHDATE": "19900401",
+    "ZIP": "2114"
+  },
+  {
+    "patient_id": "rec-4517-dup-0",
+    "FIRST": "ISABE LLA",
+    "LAST": "WALLER",
+    "BIRTHDATE": "19500719",
+    "ZIP": "5035"
+  },
+  {
+    "patient_id": "rec-4595-dup-0",
+    "FIRST": "SAMUEL",
+    "LAST": "RUDD",
+    "BIRTHDATE": "19580819",
+    "ZIP": "3453"
+  },
+  {
+    "patient_id": "rec-316-dup-0",
+    "FIRST": "JORDAN",
+    "LAST": "WHIE",
+    "BIRTHDATE": "19890416",
+    "ZIP": "2148"
+  },
+  {
+    "patient_id": "rec-1413-dup-0",
+    "FIRST": "BRIELLE",
+    "LAST": "SPEABRS",
+    "BIRTHDATE": "19890201",
+    "ZIP": "3350"
+  },
+  {
+    "patient_id": "rec-470-dup-0",
+    "FIRST": "HARRY",
+    "LAST": "BISHOP",
+    "BIRTHDATE": "19781114",
+    "ZIP": "4830"
+  },
+  {
+    "patient_id": "rec-2871-dup-0",
+    "FIRST": "NOAH",
+    "LAST": "FUSCO",
+    "BIRTHDATE": "19490107",
+    "ZIP": "3400"
+  },
+  {
+    "patient_id": "rec-4096-dup-0",
+    "FIRST": "STELLA",
+    "LAST": "CLARKE",
+    "BIRTHDATE": "19020227",
+    "ZIP": "3152"
+  },
+  {
+    "patient_id": "rec-567-dup-0",
+    "FIRST": "BRADLEY",
+    "LAST": "SRIBAR",
+    "BIRTHDATE": "19511217",
+    "ZIP": "2710"
+  },
+  {
+    "patient_id": "rec-3089-dup-0",
+    "FIRST": "ANNABEL",
+    "LAST": "THROPR",
+    "BIRTHDATE": "19920305",
+    "ZIP": "4670"
+  },
+  {
+    "patient_id": "rec-4233-dup-0",
+    "FIRST": "JOSHUA",
+    "LAST": "DIXON",
+    "BIRTHDATE": "19481014",
+    "ZIP": "2617"
+  },
+  {
+    "patient_id": "rec-3874-dup-0",
+    "FIRST": "JACOB",
+    "LAST": "WBEB",
+    "BIRTHDATE": "19450315",
+    "ZIP": "6050"
+  },
+  {
+    "patient_id": "rec-1168-dup-0",
+    "FIRST": "ISABELLA",
+    "LAST": "RYAN",
+    "BIRTHDATE": "19331204",
+    "ZIP": "3058"
+  },
+  {
+    "patient_id": "rec-4618-dup-0",
+    "FIRST": "CHLOE",
+    "LAST": "MUSOILNO",
+    "BIRTHDATE": "",
+    "ZIP": "3728"
+  },
+  {
+    "patient_id": "rec-2896-dup-0",
+    "FIRST": "BLAKE",
+    "LAST": "MCVICAR",
+    "BIRTHDATE": "19890504",
+    "ZIP": "3009"
+  },
+  {
+    "patient_id": "rec-3044-dup-0",
+    "FIRST": "NICHOLAS",
+    "LAST": "MYCKO",
+    "BIRTHDATE": "19450728",
+    "ZIP": "3000"
+  },
+  {
+    "patient_id": "rec-2852-dup-0",
+    "FIRST": "KIANA",
+    "LAST": "HUXLEY",
+    "BIRTHDATE": "19140529",
+    "ZIP": "2517"
+  },
+  {
+    "patient_id": "rec-1492-dup-0",
+    "FIRST": "MACORMACK",
+    "LAST": "CAMPBALL",
+    "BIRTHDATE": "19640101",
+    "ZIP": "2546"
+  },
+  {
+    "patient_id": "rec-1108-dup-0",
+    "FIRST": "LACHLN",
+    "LAST": "MURTON",
+    "BIRTHDATE": "19770527",
+    "ZIP": "2707"
+  },
+  {
+    "patient_id": "rec-2621-dup-0",
+    "FIRST": "CASEY",
+    "LAST": "HERAN",
+    "BIRTHDATE": "19390522",
+    "ZIP": "6135"
+  },
+  {
+    "patient_id": "rec-2867-dup-0",
+    "FIRST": "BAILEY",
+    "LAST": "SATTE RLEY",
+    "BIRTHDATE": "19730919",
+    "ZIP": "2074"
+  },
+  {
+    "patient_id": "rec-2979-dup-0",
+    "FIRST": "CALEB",
+    "LAST": "DABINET",
+    "BIRTHDATE": "19040620",
+    "ZIP": "3133"
+  },
+  {
+    "patient_id": "rec-4466-dup-0",
+    "FIRST": "BLLKE",
+    "LAST": "WHITE",
+    "BIRTHDATE": "19731009",
+    "ZIP": "2800"
+  },
+  {
+    "patient_id": "rec-4903-dup-0",
+    "FIRST": "MIHAL",
+    "LAST": "HANNSH",
+    "BIRTHDATE": "",
+    "ZIP": "6060"
+  },
+  {
+    "patient_id": "rec-1445-dup-0",
+    "FIRST": "PAIGE",
+    "LAST": "WEBB",
+    "BIRTHDATE": "19341104",
+    "ZIP": "5023"
+  },
+  {
+    "patient_id": "rec-2854-dup-0",
+    "FIRST": "NAHAN",
+    "LAST": "BISHOP",
+    "BIRTHDATE": "19961008",
+    "ZIP": "2530"
+  },
+  {
+    "patient_id": "rec-4281-dup-0",
+    "FIRST": "SARAA",
+    "LAST": "CARMODY",
+    "BIRTHDATE": "19830421",
+    "ZIP": "4650"
+  },
+  {
+    "patient_id": "rec-1831-dup-0",
+    "FIRST": "MIA",
+    "LAST": "REID",
+    "BIRTHDATE": "19800421",
+    "ZIP": "3777"
+  },
+  {
+    "patient_id": "rec-172-dup-0",
+    "FIRST": "ADAMX",
+    "LAST": "CRAZE",
+    "BIRTHDATE": "19270510",
+    "ZIP": "3199"
+  },
+  {
+    "patient_id": "rec-2239-dup-0",
+    "FIRST": "MAKENZI",
+    "LAST": "ELPHICK",
+    "BIRTHDATE": "19500810",
+    "ZIP": "4214"
+  },
+  {
+    "patient_id": "rec-2873-dup-0",
+    "FIRST": "RHYS",
+    "LAST": "HORSLEY",
+    "BIRTHDATE": "19070227",
+    "ZIP": "7130"
+  },
+  {
+    "patient_id": "rec-3040-dup-0",
+    "FIRST": "ZANE",
+    "LAST": "WEBB",
+    "BIRTHDATE": "19190523",
+    "ZIP": "6018"
+  },
+  {
+    "patient_id": "rec-1015-dup-0",
+    "FIRST": "BAILEY",
+    "LAST": "ZILM",
+    "BIRTHDATE": "19471001",
+    "ZIP": "6112"
+  },
+  {
+    "patient_id": "rec-2154-dup-0",
+    "FIRST": "PHOEBE",
+    "LAST": "",
+    "BIRTHDATE": "19061113",
+    "ZIP": "2323"
+  },
+  {
+    "patient_id": "rec-4799-dup-0",
+    "FIRST": "MOLLY",
+    "LAST": "HANNA",
+    "BIRTHDATE": "19171018",
+    "ZIP": "2032"
+  },
+  {
+    "patient_id": "rec-3528-dup-0",
+    "FIRST": "",
+    "LAST": "GIBB",
+    "BIRTHDATE": "19090430",
+    "ZIP": "6333"
+  },
+  {
+    "patient_id": "rec-2434-dup-0",
+    "FIRST": "",
+    "LAST": "EBERT",
+    "BIRTHDATE": "19310909",
+    "ZIP": "6061"
+  },
+  {
+    "patient_id": "rec-4382-dup-0",
+    "FIRST": "CAMBELL",
+    "LAST": "COTEMAN",
+    "BIRTHDATE": "19731016",
+    "ZIP": "3803"
+  },
+  {
+    "patient_id": "rec-2786-dup-0",
+    "FIRST": "MARKO",
+    "LAST": "LAMPREY",
+    "BIRTHDATE": "19401125",
+    "ZIP": "6083"
+  },
+  {
+    "patient_id": "rec-2685-dup-0",
+    "FIRST": "JOE",
+    "LAST": "LODGW",
+    "BIRTHDATE": "19710830",
+    "ZIP": "4016"
+  },
+  {
+    "patient_id": "rec-3436-dup-0",
+    "FIRST": "ETHAN",
+    "LAST": "MARSON",
+    "BIRTHDATE": "19100123",
+    "ZIP": "2035"
+  },
+  {
+    "patient_id": "rec-4668-dup-0",
+    "FIRST": "ELTON",
+    "LAST": "COLDICUTT",
+    "BIRTHDATE": "19341016",
+    "ZIP": "5037"
+  },
+  {
+    "patient_id": "rec-3570-dup-0",
+    "FIRST": "JA XSON",
+    "LAST": "SELHT",
+    "BIRTHDATE": "19130707",
+    "ZIP": "2066"
+  },
+  {
+    "patient_id": "rec-490-dup-0",
+    "FIRST": "CRYSTAL",
+    "LAST": "WEBB",
+    "BIRTHDATE": "19800226",
+    "ZIP": "3095"
+  },
+  {
+    "patient_id": "rec-3777-dup-0",
+    "FIRST": "LACHLARN",
+    "LAST": "RICARD",
+    "BIRTHDATE": "19531101",
+    "ZIP": "4158"
+  },
+  {
+    "patient_id": "rec-4113-dup-0",
+    "FIRST": "SOPHIE",
+    "LAST": "AU",
+    "BIRTHDATE": "",
+    "ZIP": "3192"
+  },
+  {
+    "patient_id": "rec-4592-dup-0",
+    "FIRST": "ELIZABETH",
+    "LAST": "NOBLI",
+    "BIRTHDATE": "19820730",
+    "ZIP": "2458"
+  },
+  {
+    "patient_id": "rec-4070-dup-0",
+    "FIRST": "CHANDLER",
+    "LAST": "HAMISH",
+    "BIRTHDATE": "19871001",
+    "ZIP": "2831"
+  },
+  {
+    "patient_id": "rec-4862-dup-0",
+    "FIRST": "MATTHEW",
+    "LAST": "WALMS",
+    "BIRTHDATE": "19280328",
+    "ZIP": "3352"
+  },
+  {
+    "patient_id": "rec-629-dup-0",
+    "FIRST": "WILLIM",
+    "LAST": "LUND",
+    "BIRTHDATE": "19211017",
+    "ZIP": "4350"
+  },
+  {
+    "patient_id": "rec-2447-dup-0",
+    "FIRST": "MATTHEO",
+    "LAST": "GODFLEY",
+    "BIRTHDATE": "19811231",
+    "ZIP": "2444"
+  },
+  {
+    "patient_id": "rec-2694-dup-0",
+    "FIRST": "EBONY",
+    "LAST": "PINIROS",
+    "BIRTHDATE": "19030607",
+    "ZIP": "2913"
+  },
+  {
+    "patient_id": "rec-3899-dup-0",
+    "FIRST": "NOAH",
+    "LAST": "BERRY",
+    "BIRTHDATE": "19240908",
+    "ZIP": "5251"
+  },
+  {
+    "patient_id": "rec-4878-dup-0",
+    "FIRST": "",
+    "LAST": "LOWRY",
+    "BIRTHDATE": "19350708",
+    "ZIP": "2770"
+  },
+  {
+    "patient_id": "rec-1503-dup-0",
+    "FIRST": "JASMINE",
+    "LAST": "RYAH",
+    "BIRTHDATE": "19161002",
+    "ZIP": "3072"
+  },
+  {
+    "patient_id": "rec-4831-dup-0",
+    "FIRST": "CLEB",
+    "LAST": "THORPE",
+    "BIRTHDATE": "19590118",
+    "ZIP": "2641"
+  },
+  {
+    "patient_id": "rec-888-dup-0",
+    "FIRST": "CAITLIN",
+    "LAST": "BERRY",
+    "BIRTHDATE": "19780804",
+    "ZIP": "4075"
+  },
+  {
+    "patient_id": "rec-3917-dup-0",
+    "FIRST": "ANGELINA",
+    "LAST": "LOWRY",
+    "BIRTHDATE": "19350921",
+    "ZIP": "3284"
+  },
+  {
+    "patient_id": "rec-2713-dup-0",
+    "FIRST": "BENJAMIN",
+    "LAST": "MORR ISON",
+    "BIRTHDATE": "19761231",
+    "ZIP": "0280"
+  },
+  {
+    "patient_id": "rec-3390-dup-0",
+    "FIRST": "EVAN",
+    "LAST": "",
+    "BIRTHDATE": "19450220",
+    "ZIP": "2289"
+  },
+  {
+    "patient_id": "rec-109-dup-0",
+    "FIRST": "DNAIEL",
+    "LAST": "FYSH",
+    "BIRTHDATE": "19620207",
+    "ZIP": "2333"
+  },
+  {
+    "patient_id": "rec-4162-dup-0",
+    "FIRST": "MOLLIE",
+    "LAST": "SHERRIFF",
+    "BIRTHDATE": "19051216",
+    "ZIP": "4207"
+  },
+  {
+    "patient_id": "rec-1226-dup-0",
+    "FIRST": "SETH",
+    "LAST": "MOOVDY",
+    "BIRTHDATE": "19270524",
+    "ZIP": "3156"
+  },
+  {
+    "patient_id": "rec-2175-dup-0",
+    "FIRST": "BRIANNA",
+    "LAST": "WARDLE",
+    "BIRTHDATE": "19440826",
+    "ZIP": "3165"
+  },
+  {
+    "patient_id": "rec-2820-dup-0",
+    "FIRST": "MILLIE",
+    "LAST": "NEVILLE",
+    "BIRTHDATE": "19950511",
+    "ZIP": "2066"
+  },
+  {
+    "patient_id": "rec-4051-dup-0",
+    "FIRST": "LUKE",
+    "LAST": "MCCARTYY",
+    "BIRTHDATE": "19521124",
+    "ZIP": "2160"
+  },
+  {
+    "patient_id": "rec-4486-dup-0",
+    "FIRST": "HAYEY",
+    "LAST": "RYAN",
+    "BIRTHDATE": "19880816",
+    "ZIP": "2750"
+  },
+  {
+    "patient_id": "rec-3316-dup-0",
+    "FIRST": "SOPHIE",
+    "LAST": "COULSON",
+    "BIRTHDATE": "19690320",
+    "ZIP": "5097"
+  },
+  {
+    "patient_id": "rec-687-dup-0",
+    "FIRST": "BRODIE",
+    "LAST": "GREN",
+    "BIRTHDATE": "19690410",
+    "ZIP": "3175"
+  },
+  {
+    "patient_id": "rec-1552-dup-0",
+    "FIRST": "DANIEL",
+    "LAST": "CALLAHTN",
+    "BIRTHDATE": "19530309",
+    "ZIP": "2400"
+  },
+  {
+    "patient_id": "rec-802-dup-0",
+    "FIRST": "MYA",
+    "LAST": "MCCARTHY",
+    "BIRTHDATE": "19120729",
+    "ZIP": "2063"
+  },
+  {
+    "patient_id": "rec-1880-dup-0",
+    "FIRST": "LIAM",
+    "LAST": "COENEN",
+    "BIRTHDATE": "19690602",
+    "ZIP": "6060"
+  },
+  {
+    "patient_id": "rec-2306-dup-0",
+    "FIRST": "ZALI",
+    "LAST": "WHITE",
+    "BIRTHDATE": "19020311",
+    "ZIP": "6280"
+  },
+  {
+    "patient_id": "rec-394-dup-0",
+    "FIRST": "LACHLAN",
+    "LAST": "RYAN",
+    "BIRTHDATE": "19480724",
+    "ZIP": "3168"
+  },
+  {
+    "patient_id": "rec-2963-dup-0",
+    "FIRST": "FYYNLAY",
+    "LAST": "DEBLASIO",
+    "BIRTHDATE": "19161102",
+    "ZIP": "2790"
+  },
+  {
+    "patient_id": "rec-4451-dup-0",
+    "FIRST": "JARUS",
+    "LAST": "SCAMNOI",
+    "BIRTHDATE": "19120912",
+    "ZIP": "4670"
+  },
+  {
+    "patient_id": "rec-8-dup-0",
+    "FIRST": "NICHOLAS",
+    "LAST": "PROCTER",
+    "BIRTHDATE": "19031219",
+    "ZIP": "2089"
+  },
+  {
+    "patient_id": "rec-2543-dup-0",
+    "FIRST": "MIA",
+    "LAST": "WHITE",
+    "BIRTHDATE": "19640403",
+    "ZIP": "2905"
+  },
+  {
+    "patient_id": "rec-1340-dup-0",
+    "FIRST": "SPENCER",
+    "LAST": "KLUS",
+    "BIRTHDATE": "19020122",
+    "ZIP": "5097"
+  },
+  {
+    "patient_id": "rec-1582-dup-0",
+    "FIRST": "HANNAH",
+    "LAST": "RIVERS",
+    "BIRTHDATE": "19521217",
+    "ZIP": "2487"
+  },
+  {
+    "patient_id": "rec-3311-dup-0",
+    "FIRST": "COBY",
+    "LAST": "BRINSMEAD",
+    "BIRTHDATE": "19391009",
+    "ZIP": "4552"
+  },
+  {
+    "patient_id": "rec-4549-dup-0",
+    "FIRST": "MITCHELL",
+    "LAST": "GREEN",
+    "BIRTHDATE": "19250116",
+    "ZIP": "2430"
+  },
+  {
+    "patient_id": "rec-3292-dup-0",
+    "FIRST": "MIKAYLA",
+    "LAST": "SIVIOUR",
+    "BIRTHDATE": "19850704",
+    "ZIP": "0237"
+  },
+  {
+    "patient_id": "rec-1655-dup-0",
+    "FIRST": "LILY",
+    "LAST": "INNIS",
+    "BIRTHDATE": "19880321",
+    "ZIP": "3002"
+  },
+  {
+    "patient_id": "rec-3575-dup-0",
+    "FIRST": "TAYLA",
+    "LAST": "COULSON",
+    "BIRTHDATE": "19300517",
+    "ZIP": "4305"
+  },
+  {
+    "patient_id": "rec-278-dup-0",
+    "FIRST": "SAMUEL",
+    "LAST": "GILBERTSON",
+    "BIRTHDATE": "19581011",
+    "ZIP": "6151"
+  },
+  {
+    "patient_id": "rec-649-dup-0",
+    "FIRST": "MI",
+    "LAST": "HAEUSLER",
+    "BIRTHDATE": "19091107",
+    "ZIP": "3011"
+  },
+  {
+    "patient_id": "rec-3088-dup-0",
+    "FIRST": "SACHI N",
+    "LAST": "",
+    "BIRTHDATE": "19820717",
+    "ZIP": "2750"
+  },
+  {
+    "patient_id": "rec-4091-dup-0",
+    "FIRST": "CHEYENZE",
+    "LAST": "CAMPBELL",
+    "BIRTHDATE": "19080715",
+    "ZIP": "4814"
+  },
+  {
+    "patient_id": "rec-903-dup-0",
+    "FIRST": "BARISIC",
+    "LAST": "BRIANNA",
+    "BIRTHDATE": "19750703",
+    "ZIP": "3220"
+  },
+  {
+    "patient_id": "rec-536-dup-0",
+    "FIRST": "ALEISHA",
+    "LAST": "LOWED",
+    "BIRTHDATE": "19731203",
+    "ZIP": "2445"
+  },
+  {
+    "patient_id": "rec-497-dup-0",
+    "FIRST": "EMII LY",
+    "LAST": "COBGIN",
+    "BIRTHDATE": "19991209",
+    "ZIP": "2230"
+  },
+  {
+    "patient_id": "rec-2100-dup-0",
+    "FIRST": "TALIA",
+    "LAST": "MILLAF",
+    "BIRTHDATE": "19800606",
+    "ZIP": "2250"
+  },
+  {
+    "patient_id": "rec-597-dup-0",
+    "FIRST": "SHENAE",
+    "LAST": "LESLIE",
+    "BIRTHDATE": "19710804",
+    "ZIP": "4151"
+  },
+  {
+    "patient_id": "rec-891-dup-0",
+    "FIRST": "GREGORY",
+    "LAST": "TIMPERON",
+    "BIRTHDATE": "19531206",
+    "ZIP": "2564"
+  },
+  {
+    "patient_id": "rec-3783-dup-0",
+    "FIRST": "KATELYN",
+    "LAST": "NEWPORT",
+    "BIRTHDATE": "19401219",
+    "ZIP": "4662"
+  },
+  {
+    "patient_id": "rec-2190-dup-0",
+    "FIRST": "DIMITRI",
+    "LAST": "KOWALD",
+    "BIRTHDATE": "19510207",
+    "ZIP": "2430"
+  },
+  {
+    "patient_id": "rec-424-dup-0",
+    "FIRST": "NICHOLAS",
+    "LAST": "SCANTLEBURY",
+    "BIRTHDATE": "19370405",
+    "ZIP": "3585"
+  },
+  {
+    "patient_id": "rec-4620-dup-0",
+    "FIRST": "FLYNN",
+    "LAST": "ZILKM",
+    "BIRTHDATE": "19500619",
+    "ZIP": "3068"
+  },
+  {
+    "patient_id": "rec-2353-dup-0",
+    "FIRST": "BENJAMIN",
+    "LAST": "BELLON",
+    "BIRTHDATE": "19120805",
+    "ZIP": "4406"
+  },
+  {
+    "patient_id": "rec-3336-dup-0",
+    "FIRST": "JACOBJ",
+    "LAST": "CROSSM AN",
+    "BIRTHDATE": "19681226",
+    "ZIP": "5031"
+  },
+  {
+    "patient_id": "rec-3004-dup-0",
+    "FIRST": "ZACHARY",
+    "LAST": "HULANDS",
+    "BIRTHDATE": "19360826",
+    "ZIP": "5161"
+  },
+  {
+    "patient_id": "rec-1270-dup-0",
+    "FIRST": "ELLE",
+    "LAST": "MATTEHWS",
+    "BIRTHDATE": "19960094",
+    "ZIP": "6058"
+  },
+  {
+    "patient_id": "rec-2798-dup-0",
+    "FIRST": "KANE",
+    "LAST": "CARBONE",
+    "BIRTHDATE": "19960506",
+    "ZIP": "4030"
+  },
+  {
+    "patient_id": "rec-304-dup-0",
+    "FIRST": "ZOE",
+    "LAST": "WASTLL",
+    "BIRTHDATE": "19981215",
+    "ZIP": "3350"
+  },
+  {
+    "patient_id": "rec-1905-dup-0",
+    "FIRST": "ARREN",
+    "LAST": "MATTHEWS",
+    "BIRTHDATE": "19860121",
+    "ZIP": "3617"
+  },
+  {
+    "patient_id": "rec-4874-dup-0",
+    "FIRST": "SILAS",
+    "LAST": "COULSON",
+    "BIRTHDATE": "19770903",
+    "ZIP": "6457"
+  },
+  {
+    "patient_id": "rec-3974-dup-0",
+    "FIRST": "CARLY",
+    "LAST": "WEBB",
+    "BIRTHDATE": "19121203",
+    "ZIP": "3225"
+  },
+  {
+    "patient_id": "rec-603-dup-0",
+    "FIRST": "EBONY",
+    "LAST": "ZAFFIMO",
+    "BIRTHDATE": "19420501",
+    "ZIP": "4305"
+  },
+  {
+    "patient_id": "rec-821-dup-0",
+    "FIRST": "CHLOE",
+    "LAST": "CONDO",
+    "BIRTHDATE": "19170115",
+    "ZIP": "5082"
+  },
+  {
+    "patient_id": "rec-54-dup-0",
+    "FIRST": "IMOWEN",
+    "LAST": "WHILLAS",
+    "BIRTHDATE": "19090319",
+    "ZIP": "2170"
+  },
+  {
+    "patient_id": "rec-4274-dup-0",
+    "FIRST": "MARLEGIH",
+    "LAST": "WHITE",
+    "BIRTHDATE": "19900270",
+    "ZIP": "2165"
+  },
+  {
+    "patient_id": "rec-4277-dup-0",
+    "FIRST": "MITCHELL",
+    "LAST": "FLANNERY",
+    "BIRTHDATE": "19581016",
+    "ZIP": "5088"
+  },
+  {
+    "patient_id": "rec-4463-dup-0",
+    "FIRST": "ISABELLA",
+    "LAST": "",
+    "BIRTHDATE": "19440214",
+    "ZIP": "2092"
+  },
+  {
+    "patient_id": "rec-3-dup-0",
+    "FIRST": "REEVE",
+    "LAST": "STANLHY",
+    "BIRTHDATE": "19190811",
+    "ZIP": "2474"
+  },
+  {
+    "patient_id": "rec-4747-dup-0",
+    "FIRST": "ROBERTZA",
+    "LAST": "CAIRE",
+    "BIRTHDATE": "19630418",
+    "ZIP": "5113"
+  },
+  {
+    "patient_id": "rec-1195-dup-0",
+    "FIRST": "JESWICA",
+    "LAST": "BLACKWELL",
+    "BIRTHDATE": "19801015",
+    "ZIP": "2795"
+  },
+  {
+    "patient_id": "rec-585-dup-0",
+    "FIRST": "STEPHENSON",
+    "LAST": "DANNY",
+    "BIRTHDATE": "19831019",
+    "ZIP": "3133"
+  },
+  {
+    "patient_id": "rec-2114-dup-0",
+    "FIRST": "CHLOE",
+    "LAST": "LOWME",
+    "BIRTHDATE": "19840502",
+    "ZIP": "4306"
+  },
+  {
+    "patient_id": "rec-2936-dup-0",
+    "FIRST": "TINFINA",
+    "LAST": "HARRISON",
+    "BIRTHDATE": "19880108",
+    "ZIP": "2217"
+  },
+  {
+    "patient_id": "rec-4660-dup-0",
+    "FIRST": "GEORGIA",
+    "LAST": "CLARKE",
+    "BIRTHDATE": "19990330",
+    "ZIP": "6111"
+  },
+  {
+    "patient_id": "rec-2627-dup-0",
+    "FIRST": "SETH",
+    "LAST": "DONALDSON",
+    "BIRTHDATE": "",
+    "ZIP": "2153"
+  },
+  {
+    "patient_id": "rec-2876-dup-0",
+    "FIRST": "",
+    "LAST": "GREEN",
+    "BIRTHDATE": "19421213",
+    "ZIP": "5063"
+  },
+  {
+    "patient_id": "rec-3599-dup-0",
+    "FIRST": "SOPHIE",
+    "LAST": "MASOJN",
+    "BIRTHDATE": "19341211",
+    "ZIP": "2020"
+  },
+  {
+    "patient_id": "rec-654-dup-0",
+    "FIRST": "DEVAN",
+    "LAST": "RIDDELL",
+    "BIRTHDATE": "19391217",
+    "ZIP": "2257"
+  },
+  {
+    "patient_id": "rec-4305-dup-0",
+    "FIRST": "",
+    "LAST": "NOBLE",
+    "BIRTHDATE": "19710327",
+    "ZIP": "2290"
+  },
+  {
+    "patient_id": "rec-1592-dup-0",
+    "FIRST": "KARLI",
+    "LAST": "CAMPBZELL",
+    "BIRTHDATE": "19580309",
+    "ZIP": "2118"
+  },
+  {
+    "patient_id": "rec-1414-dup-0",
+    "FIRST": "ZALI",
+    "LAST": "EGLINTON",
+    "BIRTHDATE": "19300914",
+    "ZIP": "2122"
+  },
+  {
+    "patient_id": "rec-4422-dup-0",
+    "FIRST": "",
+    "LAST": "RYAN",
+    "BIRTHDATE": "19560126",
+    "ZIP": "2580"
+  },
+  {
+    "patient_id": "rec-1760-dup-0",
+    "FIRST": "NICHOLSA",
+    "LAST": "HO",
+    "BIRTHDATE": "19680630",
+    "ZIP": "4061"
+  },
+  {
+    "patient_id": "rec-4508-dup-0",
+    "FIRST": "HARRISON",
+    "LAST": "MCNEULL",
+    "BIRTHDATE": "19280108",
+    "ZIP": "2319"
+  },
+  {
+    "patient_id": "rec-3107-dup-0",
+    "FIRST": "EMIIY",
+    "LAST": "BRAITHWAITE",
+    "BIRTHDATE": "19140328",
+    "ZIP": "4814"
+  },
+  {
+    "patient_id": "rec-4808-dup-0",
+    "FIRST": "LUCYW",
+    "LAST": "SATTERLEY",
+    "BIRTHDATE": "19660516",
+    "ZIP": "4226"
+  },
+  {
+    "patient_id": "rec-722-dup-0",
+    "FIRST": "LACHLAN",
+    "LAST": "GOLDSWORTHY",
+    "BIRTHDATE": "19380108",
+    "ZIP": "2038"
+  },
+  {
+    "patient_id": "rec-3907-dup-0",
+    "FIRST": "TIMOTHY",
+    "LAST": "HAYTHORPE",
+    "BIRTHDATE": "19200714",
+    "ZIP": "2603"
+  },
+  {
+    "patient_id": "rec-80-dup-0",
+    "FIRST": "BLAKE",
+    "LAST": "WHITE",
+    "BIRTHDATE": "19180815",
+    "ZIP": "2067"
+  },
+  {
+    "patient_id": "rec-1054-dup-0",
+    "FIRST": "JOSHUA",
+    "LAST": "CAPEL",
+    "BIRTHDATE": "19090522",
+    "ZIP": "4207"
+  },
+  {
+    "patient_id": "rec-317-dup-0",
+    "FIRST": "AMBER",
+    "LAST": "NICOLAKOPOULOS",
+    "BIRTHDATE": "19910707",
+    "ZIP": "2905"
+  },
+  {
+    "patient_id": "rec-370-dup-0",
+    "FIRST": "ISABLEL",
+    "LAST": "LOWE",
+    "BIRTHDATE": "19771116",
+    "ZIP": "2032"
+  },
+  {
+    "patient_id": "rec-4612-dup-0",
+    "FIRST": "ALANA",
+    "LAST": "MANSON",
+    "BIRTHDATE": "19460725",
+    "ZIP": "2118"
+  },
+  {
+    "patient_id": "rec-4337-dup-0",
+    "FIRST": "BLAKE",
+    "LAST": "SETED",
+    "BIRTHDATE": "19880408",
+    "ZIP": "2731"
+  },
+  {
+    "patient_id": "rec-2887-dup-0",
+    "FIRST": "BRODY",
+    "LAST": "STEARNNES",
+    "BIRTHDATE": "19440417",
+    "ZIP": "3639"
+  },
+  {
+    "patient_id": "rec-2104-dup-0",
+    "FIRST": "OLIVIA",
+    "LAST": "LEONG",
+    "BIRTHDATE": "19820831",
+    "ZIP": "3177"
+  },
+  {
+    "patient_id": "rec-622-dup-0",
+    "FIRST": "JOSHUA",
+    "LAST": "AVDIC",
+    "BIRTHDATE": "19200415",
+    "ZIP": "3134"
+  },
+  {
+    "patient_id": "rec-764-dup-0",
+    "FIRST": "DEVAN",
+    "LAST": "CLATKE",
+    "BIRTHDATE": "19060130",
+    "ZIP": "4127"
+  },
+  {
+    "patient_id": "rec-3326-dup-0",
+    "FIRST": "JARRYD",
+    "LAST": "GEORGE",
+    "BIRTHDATE": "19320810",
+    "ZIP": "3071"
+  },
+  {
+    "patient_id": "rec-4475-dup-0",
+    "FIRST": "WILLIAM",
+    "LAST": "RICHMOND",
+    "BIRTHDATE": "19110103",
+    "ZIP": "6076"
+  },
+  {
+    "patient_id": "rec-1697-dup-0",
+    "FIRST": "ANDIE",
+    "LAST": "GEORGE",
+    "BIRTHDATE": "19490414",
+    "ZIP": "3121"
+  },
+  {
+    "patient_id": "rec-4404-dup-0",
+    "FIRST": "NICHOLAS",
+    "LAST": "COMMOYNS",
+    "BIRTHDATE": "19980815",
+    "ZIP": "5169"
+  },
+  {
+    "patient_id": "rec-3780-dup-0",
+    "FIRST": "ETHAN",
+    "LAST": "HAND",
+    "BIRTHDATE": "19411222",
+    "ZIP": "5075"
+  },
+  {
+    "patient_id": "rec-636-dup-0",
+    "FIRST": "VASZOCZ",
+    "LAST": "ADAM",
+    "BIRTHDATE": "",
+    "ZIP": "3153"
+  },
+  {
+    "patient_id": "rec-2965-dup-0",
+    "FIRST": "TIARNA",
+    "LAST": "HARRIGTON",
+    "BIRTHDATE": "19060622",
+    "ZIP": "5264"
+  },
+  {
+    "patient_id": "rec-683-dup-0",
+    "FIRST": "OSCXAR",
+    "LAST": "ZDANOWICZ",
+    "BIRTHDATE": "19450906",
+    "ZIP": "2088"
+  },
+  {
+    "patient_id": "rec-4169-dup-0",
+    "FIRST": "LUGE",
+    "LAST": "MENZIES",
+    "BIRTHDATE": "19710422",
+    "ZIP": "6072"
+  },
+  {
+    "patient_id": "rec-1399-dup-0",
+    "FIRST": "CHARLEE",
+    "LAST": "",
+    "BIRTHDATE": "19105412",
+    "ZIP": "2548"
+  },
+  {
+    "patient_id": "rec-2449-dup-0",
+    "FIRST": "TESS",
+    "LAST": "GREEN",
+    "BIRTHDATE": "19600324",
+    "ZIP": "3013"
+  },
+  {
+    "patient_id": "rec-3724-dup-0",
+    "FIRST": "JACOB",
+    "LAST": "BEATTON",
+    "BIRTHDATE": "19860630",
+    "ZIP": "2643"
+  },
+  {
+    "patient_id": "rec-4294-dup-0",
+    "FIRST": "",
+    "LAST": "MELHAM",
+    "BIRTHDATE": "19911210",
+    "ZIP": "2663"
+  },
+  {
+    "patient_id": "rec-2379-dup-0",
+    "FIRST": "JACQULINE",
+    "LAST": "MALIAUSKAS",
+    "BIRTHDATE": "19840808",
+    "ZIP": "4878"
+  },
+  {
+    "patient_id": "rec-2445-dup-0",
+    "FIRST": "ELLA",
+    "LAST": "CAMPAIN",
+    "BIRTHDATE": "19900406",
+    "ZIP": "2160"
+  },
+  {
+    "patient_id": "rec-3171-dup-0",
+    "FIRST": "JAJIE",
+    "LAST": "FERNANDO",
+    "BIRTHDATE": "19200720",
+    "ZIP": "3910"
+  },
+  {
+    "patient_id": "rec-1695-dup-0",
+    "FIRST": "ABBEY",
+    "LAST": "MALIN",
+    "BIRTHDATE": "19850328",
+    "ZIP": "2080"
+  },
+  {
+    "patient_id": "rec-240-dup-0",
+    "FIRST": "SETH",
+    "LAST": "JOLLY",
+    "BIRTHDATE": "",
+    "ZIP": "4370"
+  },
+  {
+    "patient_id": "rec-3327-dup-0",
+    "FIRST": "ELLA",
+    "LAST": "BROWWNE",
+    "BIRTHDATE": "19480726",
+    "ZIP": "4564"
+  },
+  {
+    "patient_id": "rec-478-dup-0",
+    "FIRST": "JACK",
+    "LAST": "COLLINSON",
+    "BIRTHDATE": "19821223",
+    "ZIP": "4212"
+  },
+  {
+    "patient_id": "rec-2924-dup-0",
+    "FIRST": "TARNEX",
+    "LAST": "FITZPATRICK",
+    "BIRTHDATE": "19950715",
+    "ZIP": "4421"
+  },
+  {
+    "patient_id": "rec-708-dup-0",
+    "FIRST": "MILA",
+    "LAST": "CAMPBELL",
+    "BIRTHDATE": "19010602",
+    "ZIP": "2375"
+  },
+  {
+    "patient_id": "rec-4664-dup-0",
+    "FIRST": "",
+    "LAST": "CZARNIK",
+    "BIRTHDATE": "19601222",
+    "ZIP": "4252"
+  },
+  {
+    "patient_id": "rec-380-dup-0",
+    "FIRST": "KYLE",
+    "LAST": "BADAWEE",
+    "BIRTHDATE": "19020413",
+    "ZIP": "3138"
+  },
+  {
+    "patient_id": "rec-3057-dup-0",
+    "FIRST": "SOPHIE",
+    "LAST": "NOBLE",
+    "BIRTHDATE": "19440101",
+    "ZIP": "6210"
+  },
+  {
+    "patient_id": "rec-846-dup-0",
+    "FIRST": "CONNOR",
+    "LAST": "CAMP",
+    "BIRTHDATE": "19190905",
+    "ZIP": "2170"
+  },
+  {
+    "patient_id": "rec-4447-dup-0",
+    "FIRST": "HOPE",
+    "LAST": "IMOGEN",
+    "BIRTHDATE": "19770614",
+    "ZIP": "7307"
+  },
+  {
+    "patient_id": "rec-4492-dup-0",
+    "FIRST": "HAYDEN",
+    "LAST": "",
+    "BIRTHDATE": "19780531",
+    "ZIP": "3121"
+  },
+  {
+    "patient_id": "rec-3661-dup-0",
+    "FIRST": "HUDSON",
+    "LAST": "CHADOER",
+    "BIRTHDATE": "19950220",
+    "ZIP": "4570"
+  },
+  {
+    "patient_id": "rec-1350-dup-0",
+    "FIRST": "JAMES",
+    "LAST": "REID",
+    "BIRTHDATE": "19790129",
+    "ZIP": "2261"
+  },
+  {
+    "patient_id": "rec-4504-dup-0",
+    "FIRST": "JASMINE",
+    "LAST": "CAMENS",
+    "BIRTHDATE": "19020413",
+    "ZIP": "2088"
+  },
+  {
+    "patient_id": "rec-4905-dup-0",
+    "FIRST": "ELKI",
+    "LAST": "NGUYEN",
+    "BIRTHDATE": "19111101",
+    "ZIP": "6168"
+  },
+  {
+    "patient_id": "rec-299-dup-0",
+    "FIRST": "DYLAN",
+    "LAST": "BLACKLOW",
+    "BIRTHDATE": "19399222",
+    "ZIP": "2538"
+  },
+  {
+    "patient_id": "rec-2193-dup-0",
+    "FIRST": "KEATON",
+    "LAST": "GREEN",
+    "BIRTHDATE": "19040705",
+    "ZIP": "7008"
+  },
+  {
+    "patient_id": "rec-3532-dup-0",
+    "FIRST": "SAMUL",
+    "LAST": "TUNSTLAL",
+    "BIRTHDATE": "19840412",
+    "ZIP": "7216"
+  },
+  {
+    "patient_id": "rec-2989-dup-0",
+    "FIRST": "ANTN",
+    "LAST": "GOODE",
+    "BIRTHDATE": "19081025",
+    "ZIP": "2195"
+  },
+  {
+    "patient_id": "rec-2862-dup-0",
+    "FIRST": "KATELYN",
+    "LAST": "COCHRANE",
+    "BIRTHDATE": "19180604",
+    "ZIP": "3152"
+  },
+  {
+    "patient_id": "rec-311-dup-0",
+    "FIRST": "",
+    "LAST": "MAIER",
+    "BIRTHDATE": "19020410",
+    "ZIP": "4070"
+  },
+  {
+    "patient_id": "rec-680-dup-0",
+    "FIRST": "JACQUELINE",
+    "LAST": "ABBONDANDOLA",
+    "BIRTHDATE": "19690218",
+    "ZIP": "2560"
+  },
+  {
+    "patient_id": "rec-1755-dup-0",
+    "FIRST": "JAYDE N",
+    "LAST": "WHITE",
+    "BIRTHDATE": "19590819",
+    "ZIP": "4308"
+  },
+  {
+    "patient_id": "rec-4052-dup-0",
+    "FIRST": "SASIA",
+    "LAST": "ROBERTI",
+    "BIRTHDATE": "19691123",
+    "ZIP": "4078"
+  },
+  {
+    "patient_id": "rec-4901-dup-0",
+    "FIRST": "RENFREY",
+    "LAST": "ANNABELLA",
+    "BIRTHDATE": "19880902",
+    "ZIP": "3291"
+  },
+  {
+    "patient_id": "rec-117-dup-0",
+    "FIRST": "NICHOLAS",
+    "LAST": "HUXLEY",
+    "BIRTHDATE": "19921105",
+    "ZIP": "3109"
+  },
+  {
+    "patient_id": "rec-3571-dup-0",
+    "FIRST": "WILSON-WHEELER",
+    "LAST": "EMIILY",
+    "BIRTHDATE": "19610625",
+    "ZIP": "2477"
+  },
+  {
+    "patient_id": "rec-3065-dup-0",
+    "FIRST": "LOWE",
+    "LAST": "ROBBIE",
+    "BIRTHDATE": "19680428",
+    "ZIP": "4558"
+  },
+  {
+    "patient_id": "rec-2532-dup-0",
+    "FIRST": "DAVID",
+    "LAST": "NGUYEKN",
+    "BIRTHDATE": "19340626",
+    "ZIP": "3138"
+  },
+  {
+    "patient_id": "rec-4252-dup-0",
+    "FIRST": "STEPAHNIE",
+    "LAST": "TILLER",
+    "BIRTHDATE": "19631220",
+    "ZIP": "2680"
+  },
+  {
+    "patient_id": "rec-1187-dup-0",
+    "FIRST": "KIRA",
+    "LAST": "KYRICAOU",
+    "BIRTHDATE": "19820117",
+    "ZIP": "5024"
+  },
+  {
+    "patient_id": "rec-2049-dup-0",
+    "FIRST": "EMMA",
+    "LAST": "WEVB",
+    "BIRTHDATE": "19910314",
+    "ZIP": "3016"
+  },
+  {
+    "patient_id": "rec-614-dup-0",
+    "FIRST": "LEWIS",
+    "LAST": "RYAN",
+    "BIRTHDATE": "19591211",
+    "ZIP": "5128"
+  },
+  {
+    "patient_id": "rec-452-dup-0",
+    "FIRST": "RILEY",
+    "LAST": "KELLEY",
+    "BIRTHDATE": "19390207",
+    "ZIP": "2706"
+  },
+  {
+    "patient_id": "rec-4135-dup-0",
+    "FIRST": "SIMONE",
+    "LAST": "CLARKE",
+    "BIRTHDATE": "19930504",
+    "ZIP": "2765"
+  },
+  {
+    "patient_id": "rec-1741-dup-0",
+    "FIRST": "BRYCE",
+    "LAST": "LAVERTY",
+    "BIRTHDATE": "19950921",
+    "ZIP": "3162"
+  },
+  {
+    "patient_id": "rec-332-dup-0",
+    "FIRST": "CALEB",
+    "LAST": "QUIILL",
+    "BIRTHDATE": "19040203",
+    "ZIP": "5007"
+  },
+  {
+    "patient_id": "rec-1821-dup-0",
+    "FIRST": "DALE",
+    "LAST": "LAUNDY",
+    "BIRTHDATE": "",
+    "ZIP": "6112"
+  },
+  {
+    "patient_id": "rec-3178-dup-0",
+    "FIRST": "NATALIA",
+    "LAST": "MACZKOWIACK",
+    "BIRTHDATE": "19830221",
+    "ZIP": "3199"
+  },
+  {
+    "patient_id": "rec-1042-dup-0",
+    "FIRST": "ALEXA-ROSE",
+    "LAST": "NGUYEN",
+    "BIRTHDATE": "19830703",
+    "ZIP": "4305"
+  },
+  {
+    "patient_id": "rec-1927-dup-0",
+    "FIRST": "REID",
+    "LAST": "MICHAEL",
+    "BIRTHDATE": "19050922",
+    "ZIP": "2452"
+  },
+  {
+    "patient_id": "rec-239-dup-0",
+    "FIRST": "LIAM",
+    "LAST": "JOLLY",
+    "BIRTHDATE": "19931105",
+    "ZIP": "7310"
+  },
+  {
+    "patient_id": "rec-251-dup-0",
+    "FIRST": "MACKENZI",
+    "LAST": "EVERTT",
+    "BIRTHDATE": "19870303",
+    "ZIP": "3082"
+  },
+  {
+    "patient_id": "rec-2601-dup-0",
+    "FIRST": "THURLOW",
+    "LAST": "ALEXANDRA",
+    "BIRTHDATE": "19581002",
+    "ZIP": "2197"
+  },
+  {
+    "patient_id": "rec-335-dup-0",
+    "FIRST": "NODH",
+    "LAST": "REID",
+    "BIRTHDATE": "19310305",
+    "ZIP": "3032"
+  },
+  {
+    "patient_id": "rec-198-dup-0",
+    "FIRST": "ISABELLA",
+    "LAST": "SPIKCER",
+    "BIRTHDATE": "19130404",
+    "ZIP": "2780"
+  },
+  {
+    "patient_id": "rec-4452-dup-0",
+    "FIRST": "GM",
+    "LAST": "NEWEL",
+    "BIRTHDATE": "19610112",
+    "ZIP": "3202"
+  },
+  {
+    "patient_id": "rec-263-dup-0",
+    "FIRST": "JOHN",
+    "LAST": "RYAN",
+    "BIRTHDATE": "19840524",
+    "ZIP": "4605"
+  },
+  {
+    "patient_id": "rec-932-dup-0",
+    "FIRST": "",
+    "LAST": "WEBB",
+    "BIRTHDATE": "19470715",
+    "ZIP": "6166"
+  },
+  {
+    "patient_id": "rec-2461-dup-0",
+    "FIRST": "ANGUS",
+    "LAST": "GODFREY",
+    "BIRTHDATE": "19050930",
+    "ZIP": "5660"
+  },
+  {
+    "patient_id": "rec-684-dup-0",
+    "FIRST": "MILLER",
+    "LAST": "NGUYEN",
+    "BIRTHDATE": "19680122",
+    "ZIP": "2483"
+  },
+  {
+    "patient_id": "rec-4646-dup-0",
+    "FIRST": "GREEN",
+    "LAST": "INDIA",
+    "BIRTHDATE": "19720703",
+    "ZIP": "2197"
+  },
+  {
+    "patient_id": "rec-4152-dup-0",
+    "FIRST": "LACHLAN",
+    "LAST": "RAWLIBS",
+    "BIRTHDATE": "19261022",
+    "ZIP": "2089"
+  },
+  {
+    "patient_id": "rec-4290-dup-0",
+    "FIRST": "ALE",
+    "LAST": "MCKERLIE",
+    "BIRTHDATE": "19890714",
+    "ZIP": "4370"
+  },
+  {
+    "patient_id": "rec-1463-dup-0",
+    "FIRST": "HAYEDN",
+    "LAST": "MARINOS",
+    "BIRTHDATE": "19720613",
+    "ZIP": "6560"
+  },
+  {
+    "patient_id": "rec-3603-dup-0",
+    "FIRST": "ISABEOLA",
+    "LAST": "TINSLEY",
+    "BIRTHDATE": "19620924",
+    "ZIP": "5039"
+  },
+  {
+    "patient_id": "rec-4872-dup-0",
+    "FIRST": "LACHLAN",
+    "LAST": "WHITE",
+    "BIRTHDATE": "19810422",
+    "ZIP": "3390"
+  },
+  {
+    "patient_id": "rec-3146-dup-0",
+    "FIRST": "GEORGIA",
+    "LAST": "LIONIS",
+    "BIRTHDATE": "19910624",
+    "ZIP": "5520"
+  },
+  {
+    "patient_id": "rec-1396-dup-0",
+    "FIRST": "LARA",
+    "LAST": "STANLEY",
+    "BIRTHDATE": "19380827",
+    "ZIP": "3139"
+  },
+  {
+    "patient_id": "rec-1101-dup-0",
+    "FIRST": "JOSHUA",
+    "LAST": "WEBB",
+    "BIRTHDATE": "19690619",
+    "ZIP": "2420"
+  },
+  {
+    "patient_id": "rec-1002-dup-0",
+    "FIRST": "JOSHUA",
+    "LAST": "FAUSER",
+    "BIRTHDATE": "19820606",
+    "ZIP": "2280"
+  },
+  {
+    "patient_id": "rec-3962-dup-0",
+    "FIRST": "VICTORIA",
+    "LAST": "CAMPQBELL",
+    "BIRTHDATE": "19721211",
+    "ZIP": "7009"
+  },
+  {
+    "patient_id": "rec-1674-dup-0",
+    "FIRST": "KEELU",
+    "LAST": "HARRINRGTON",
+    "BIRTHDATE": "19330913",
+    "ZIP": "2830"
+  },
+  {
+    "patient_id": "rec-2282-dup-0",
+    "FIRST": "DELCAY",
+    "LAST": "ERIN",
+    "BIRTHDATE": "19120628",
+    "ZIP": "2480"
+  },
+  {
+    "patient_id": "rec-489-dup-0",
+    "FIRST": "BRANDON",
+    "LAST": "STRANGWAY",
+    "BIRTHDATE": "19220610",
+    "ZIP": "4121"
+  },
+  {
+    "patient_id": "rec-3683-dup-0",
+    "FIRST": "ALICIA",
+    "LAST": "HYLAND",
+    "BIRTHDATE": "",
+    "ZIP": "5161"
+  },
+  {
+    "patient_id": "rec-1217-dup-0",
+    "FIRST": "MADDISON",
+    "LAST": "MAHON",
+    "BIRTHDATE": "19381111",
+    "ZIP": "2224"
+  },
+  {
+    "patient_id": "rec-2031-dup-0",
+    "FIRST": "ZACHRY",
+    "LAST": "WHITE",
+    "BIRTHDATE": "19120924",
+    "ZIP": "3178"
+  },
+  {
+    "patient_id": "rec-4238-dup-0",
+    "FIRST": "ZACHARIAH",
+    "LAST": "NADELS",
+    "BIRTHDATE": "",
+    "ZIP": "2133"
+  },
+  {
+    "patient_id": "rec-1868-dup-0",
+    "FIRST": "GRAHAM-JONES",
+    "LAST": "AMELUA",
+    "BIRTHDATE": "19000619",
+    "ZIP": "2163"
+  },
+  {
+    "patient_id": "rec-422-dup-0",
+    "FIRST": "TALA",
+    "LAST": "REES",
+    "BIRTHDATE": "19800402",
+    "ZIP": "3035"
+  },
+  {
+    "patient_id": "rec-1000-dup-0",
+    "FIRST": "VICTORIA",
+    "LAST": "ZBIERSKI",
+    "BIRTHDATE": "19720503",
+    "ZIP": "5065"
+  },
+  {
+    "patient_id": "rec-134-dup-0",
+    "FIRST": "JAYDEN",
+    "LAST": "",
+    "BIRTHDATE": "19331220",
+    "ZIP": "2169"
+  },
+  {
+    "patient_id": "rec-3730-dup-0",
+    "FIRST": "SHANAYE",
+    "LAST": "NAVARRO",
+    "BIRTHDATE": "19211104",
+    "ZIP": "3064"
+  },
+  {
+    "patient_id": "rec-3997-dup-0",
+    "FIRST": "JESSICA",
+    "LAST": "BEAM",
+    "BIRTHDATE": "19040321",
+    "ZIP": "5540"
+  },
+  {
+    "patient_id": "rec-1326-dup-0",
+    "FIRST": "MADISON",
+    "LAST": "CAMPBNL",
+    "BIRTHDATE": "19480830",
+    "ZIP": "4184"
+  },
+  {
+    "patient_id": "rec-58-dup-0",
+    "FIRST": "JAYDE",
+    "LAST": "GLASS",
+    "BIRTHDATE": "19161226",
+    "ZIP": "3200"
+  },
+  {
+    "patient_id": "rec-3981-dup-0",
+    "FIRST": "JOHN",
+    "LAST": "TUKE",
+    "BIRTHDATE": "19570904",
+    "ZIP": "4558"
+  },
+  {
+    "patient_id": "rec-4423-dup-0",
+    "FIRST": "BRADLEY",
+    "LAST": "EVERETT",
+    "BIRTHDATE": "19660606",
+    "ZIP": "2267"
+  },
+  {
+    "patient_id": "rec-4178-dup-0",
+    "FIRST": "CAITLIN",
+    "LAST": "BASEY",
+    "BIRTHDATE": "19110711",
+    "ZIP": "2113"
+  },
+  {
+    "patient_id": "rec-1377-dup-0",
+    "FIRST": "DAVDI",
+    "LAST": "STAPENELL",
+    "BIRTHDATE": "19710118",
+    "ZIP": "2582"
+  },
+  {
+    "patient_id": "rec-3846-dup-0",
+    "FIRST": "KIRRA",
+    "LAST": "WATKILN",
+    "BIRTHDATE": "19700924",
+    "ZIP": "2088"
+  },
+  {
+    "patient_id": "rec-4472-dup-0",
+    "FIRST": "WILLIAM",
+    "LAST": "PIA ZZA",
+    "BIRTHDATE": "19150522",
+    "ZIP": "5605"
+  },
+  {
+    "patient_id": "rec-1524-dup-0",
+    "FIRST": "LILY",
+    "LAST": "KRISHNQN",
+    "BIRTHDATE": "19681003",
+    "ZIP": "2604"
+  },
+  {
+    "patient_id": "rec-2179-dup-0",
+    "FIRST": "THOMAS",
+    "LAST": "KINNANE",
+    "BIRTHDATE": "19700907",
+    "ZIP": "2010"
+  },
+  {
+    "patient_id": "rec-1751-dup-0",
+    "FIRST": "ISABELLA",
+    "LAST": "BLOCK",
+    "BIRTHDATE": "19111028",
+    "ZIP": "6149"
+  },
+  {
+    "patient_id": "rec-2666-dup-0",
+    "FIRST": "LAUR A",
+    "LAST": "HEFFORD",
+    "BIRTHDATE": "",
+    "ZIP": "6530"
+  },
+  {
+    "patient_id": "rec-485-dup-0",
+    "FIRST": "PATRVRCK",
+    "LAST": "GEORGE",
+    "BIRTHDATE": "19371129",
+    "ZIP": "4051"
+  },
+  {
+    "patient_id": "rec-3651-dup-0",
+    "FIRST": "TOMMY",
+    "LAST": "WHITE",
+    "BIRTHDATE": "19161007",
+    "ZIP": "2230"
+  },
+  {
+    "patient_id": "rec-1268-dup-0",
+    "FIRST": "",
+    "LAST": "REID",
+    "BIRTHDATE": "19671214",
+    "ZIP": "6026"
+  },
+  {
+    "patient_id": "rec-173-dup-0",
+    "FIRST": "ANDR EW",
+    "LAST": "RENFREY",
+    "BIRTHDATE": "19490115",
+    "ZIP": "3844"
+  },
+  {
+    "patient_id": "rec-755-dup-0",
+    "FIRST": "DEAKYN",
+    "LAST": "BL AKE",
+    "BIRTHDATE": "19540831",
+    "ZIP": "5171"
+  },
+  {
+    "patient_id": "rec-2691-dup-0",
+    "FIRST": "JACQUELINE",
+    "LAST": "VERCO",
+    "BIRTHDATE": "19340706",
+    "ZIP": "4152"
+  },
+  {
+    "patient_id": "rec-3659-dup-0",
+    "FIRST": "ALE XANDER",
+    "LAST": "VINCENT",
+    "BIRTHDATE": "19150726",
+    "ZIP": "2333"
+  },
+  {
+    "patient_id": "rec-2342-dup-0",
+    "FIRST": "LAUREN",
+    "LAST": "HILTON",
+    "BIRTHDATE": "19150223",
+    "ZIP": "2645"
+  },
+  {
+    "patient_id": "rec-3936-dup-0",
+    "FIRST": "DAKOTA",
+    "LAST": "JEFFRIES",
+    "BIRTHDATE": "19050412",
+    "ZIP": "5113"
+  },
+  {
+    "patient_id": "rec-4409-dup-0",
+    "FIRST": "JOSHUA",
+    "LAST": "NEEDHAM",
+    "BIRTHDATE": "19130421",
+    "ZIP": "2325"
+  },
+  {
+    "patient_id": "rec-1148-dup-0",
+    "FIRST": "",
+    "LAST": "REID",
+    "BIRTHDATE": "19041113",
+    "ZIP": "3172"
+  },
+  {
+    "patient_id": "rec-982-dup-0",
+    "FIRST": "",
+    "LAST": "ALLARD",
+    "BIRTHDATE": "19491011",
+    "ZIP": "4852"
+  },
+  {
+    "patient_id": "rec-951-dup-0",
+    "FIRST": "JULIANA",
+    "LAST": "AKKERMANS",
+    "BIRTHDATE": "19970330",
+    "ZIP": "4068"
+  },
+  {
+    "patient_id": "rec-4677-dup-0",
+    "FIRST": "TATE",
+    "LAST": "SPAGNOLETTI",
+    "BIRTHDATE": "19200505",
+    "ZIP": "4520"
+  },
+  {
+    "patient_id": "rec-798-dup-0",
+    "FIRST": "HENRYA",
+    "LAST": "RYAN",
+    "BIRTHDATE": "19930928",
+    "ZIP": "4019"
+  },
+  {
+    "patient_id": "rec-1227-dup-0",
+    "FIRST": "ROBERT",
+    "LAST": "CARBONE",
+    "BIRTHDATE": "19141107",
+    "ZIP": "5038"
+  },
+  {
+    "patient_id": "rec-2509-dup-0",
+    "FIRST": "JOSHU A",
+    "LAST": "BROWNE",
+    "BIRTHDATE": "19091031",
+    "ZIP": "2271"
+  },
+  {
+    "patient_id": "rec-462-dup-0",
+    "FIRST": "SIENNA",
+    "LAST": "RYA",
+    "BIRTHDATE": "19680321",
+    "ZIP": "4702"
+  },
+  {
+    "patient_id": "rec-1091-dup-0",
+    "FIRST": "MIKAZEA",
+    "LAST": "STANFOELD",
+    "BIRTHDATE": "19911222",
+    "ZIP": "4816"
+  },
+  {
+    "patient_id": "rec-2607-dup-0",
+    "FIRST": "SAMANTHA",
+    "LAST": "LEONG",
+    "BIRTHDATE": "19670430",
+    "ZIP": "3046"
+  },
+  {
+    "patient_id": "rec-144-dup-0",
+    "FIRST": "OLIVIA",
+    "LAST": "WHITW",
+    "BIRTHDATE": "19941026",
+    "ZIP": "5016"
+  },
+  {
+    "patient_id": "rec-1427-dup-0",
+    "FIRST": "BRIGETTE",
+    "LAST": "RANKINE",
+    "BIRTHDATE": "19750725",
+    "ZIP": "2229"
+  },
+  {
+    "patient_id": "rec-4-dup-0",
+    "FIRST": "JA YDE",
+    "LAST": "CROUCH",
+    "BIRTHDATE": "19250406",
+    "ZIP": "2119"
+  },
+  {
+    "patient_id": "rec-4149-dup-0",
+    "FIRST": "CHEVONNE",
+    "LAST": "MONTAKVO",
+    "BIRTHDATE": "19620511",
+    "ZIP": "2310"
+  },
+  {
+    "patient_id": "rec-2942-dup-0",
+    "FIRST": "MIKAYLA",
+    "LAST": "NGUYEN",
+    "BIRTHDATE": "19030122",
+    "ZIP": "5197"
+  },
+  {
+    "patient_id": "rec-1356-dup-0",
+    "FIRST": "RORY",
+    "LAST": "JEHLE",
+    "BIRTHDATE": "19730227",
+    "ZIP": "2340"
+  },
+  {
+    "patient_id": "rec-2764-dup-0",
+    "FIRST": "EMIILY",
+    "LAST": "GREEN",
+    "BIRTHDATE": "19310530",
+    "ZIP": "2290"
+  },
+  {
+    "patient_id": "rec-1027-dup-0",
+    "FIRST": "LUKE",
+    "LAST": "HURSEY",
+    "BIRTHDATE": "19220923",
+    "ZIP": "4017"
+  },
+  {
+    "patient_id": "rec-1308-dup-0",
+    "FIRST": "MITCHELL",
+    "LAST": "CROSSMAN",
+    "BIRTHDATE": "19751101",
+    "ZIP": "3995"
+  },
+  {
+    "patient_id": "rec-4803-dup-0",
+    "FIRST": "ANNABELLE",
+    "LAST": "ROMEYN",
+    "BIRTHDATE": "19350129",
+    "ZIP": "6155"
+  },
+  {
+    "patient_id": "rec-4357-dup-0",
+    "FIRST": "ETHAN",
+    "LAST": "COLEMAN",
+    "BIRTHDATE": "19650701",
+    "ZIP": "4701"
+  },
+  {
+    "patient_id": "rec-876-dup-0",
+    "FIRST": "SOKIC",
+    "LAST": "BENJAMIN",
+    "BIRTHDATE": "19001207",
+    "ZIP": "2153"
+  },
+  {
+    "patient_id": "rec-3085-dup-0",
+    "FIRST": "JASPER",
+    "LAST": "TSIALAFOS",
+    "BIRTHDATE": "19220428",
+    "ZIP": "2233"
+  },
+  {
+    "patient_id": "rec-1561-dup-0",
+    "FIRST": "ROBERTA",
+    "LAST": "BISHOP",
+    "BIRTHDATE": "19261110",
+    "ZIP": "3394"
+  },
+  {
+    "patient_id": "rec-3813-dup-0",
+    "FIRST": "AMY",
+    "LAST": "MASNO",
+    "BIRTHDATE": "19211126",
+    "ZIP": "3056"
+  },
+  {
+    "patient_id": "rec-3459-dup-0",
+    "FIRST": "MADISON",
+    "LAST": "CHANDLDER",
+    "BIRTHDATE": "19930607",
+    "ZIP": "2133"
+  },
+  {
+    "patient_id": "rec-1617-dup-0",
+    "FIRST": "FLYNN",
+    "LAST": "MASON",
+    "BIRTHDATE": "19110824",
+    "ZIP": "2576"
+  },
+  {
+    "patient_id": "rec-3721-dup-0",
+    "FIRST": "GEMAEY",
+    "LAST": "MEADOWTS",
+    "BIRTHDATE": "19230420",
+    "ZIP": "3146"
+  },
+  {
+    "patient_id": "rec-4365-dup-0",
+    "FIRST": "GEORGIA",
+    "LAST": "GLOVER-SMITH",
+    "BIRTHDATE": "19790813",
+    "ZIP": "5340"
+  },
+  {
+    "patient_id": "rec-743-dup-0",
+    "FIRST": "DANIEL",
+    "LAST": "WHITE",
+    "BIRTHDATE": "19870703",
+    "ZIP": "3810"
+  },
+  {
+    "patient_id": "rec-3514-dup-0",
+    "FIRST": "TANYSHAH",
+    "LAST": "WIEMANN",
+    "BIRTHDATE": "19640904",
+    "ZIP": "3337"
+  },
+  {
+    "patient_id": "rec-3996-dup-0",
+    "FIRST": "GEORGIA",
+    "LAST": "PETERSEN",
+    "BIRTHDATE": "19700324",
+    "ZIP": "3715"
+  },
+  {
+    "patient_id": "rec-2697-dup-0",
+    "FIRST": "JOSHUA",
+    "LAST": "LOWE",
+    "BIRTHDATE": "19120201",
+    "ZIP": "4705"
+  },
+  {
+    "patient_id": "rec-4569-dup-0",
+    "FIRST": "CHEREE",
+    "LAST": "BOWERMAN",
+    "BIRTHDATE": "19091213",
+    "ZIP": "3191"
+  },
+  {
+    "patient_id": "rec-4478-dup-0",
+    "FIRST": "JOEL",
+    "LAST": "REIF",
+    "BIRTHDATE": "19760904",
+    "ZIP": "3153"
+  },
+  {
+    "patient_id": "rec-1822-dup-0",
+    "FIRST": "MADDISON",
+    "LAST": "FULLGRAXBE",
+    "BIRTHDATE": "19110327",
+    "ZIP": "5070"
+  },
+  {
+    "patient_id": "rec-282-dup-0",
+    "FIRST": "FLYNN",
+    "LAST": "VAN HEYTHUYSEN",
+    "BIRTHDATE": "19780418",
+    "ZIP": "2122"
+  },
+  {
+    "patient_id": "rec-4654-dup-0",
+    "FIRST": "STROE H",
+    "LAST": "LUEK",
+    "BIRTHDATE": "19180113",
+    "ZIP": "4125"
+  },
+  {
+    "patient_id": "rec-819-dup-0",
+    "FIRST": "JESSIAC",
+    "LAST": "BASTIAANS",
+    "BIRTHDATE": "19270912",
+    "ZIP": "3029"
+  },
+  {
+    "patient_id": "rec-1425-dup-0",
+    "FIRST": "ALYSHA",
+    "LAST": "REID",
+    "BIRTHDATE": "19940904",
+    "ZIP": "3710"
+  },
+  {
+    "patient_id": "rec-447-dup-0",
+    "FIRST": "APRIL",
+    "LAST": "MCGRGEOR",
+    "BIRTHDATE": "19541028",
+    "ZIP": "2207"
+  },
+  {
+    "patient_id": "rec-3518-dup-0",
+    "FIRST": "ALEXANDER",
+    "LAST": "PRIEDT",
+    "BIRTHDATE": "19420417",
+    "ZIP": "4701"
+  },
+  {
+    "patient_id": "rec-1576-dup-0",
+    "FIRST": "LUKE",
+    "LAST": "PATERSON",
+    "BIRTHDATE": "19120208",
+    "ZIP": "4035"
+  },
+  {
+    "patient_id": "rec-4695-dup-0",
+    "FIRST": "CHRISTIAN",
+    "LAST": "DIETRICH",
+    "BIRTHDATE": "19170307",
+    "ZIP": "4560"
+  },
+  {
+    "patient_id": "rec-2095-dup-0",
+    "FIRST": "BWN",
+    "LAST": "ARMIENTO",
+    "BIRTHDATE": "",
+    "ZIP": "3630"
+  },
+  {
+    "patient_id": "rec-1050-dup-0",
+    "FIRST": "NIKKI",
+    "LAST": "NEIGK",
+    "BIRTHDATE": "19840720",
+    "ZIP": "2228"
+  },
+  {
+    "patient_id": "rec-4765-dup-0",
+    "FIRST": "RILEY",
+    "LAST": "GODFREY",
+    "BIRTHDATE": "19451121",
+    "ZIP": "3108"
+  },
+  {
+    "patient_id": "rec-4818-dup-0",
+    "FIRST": "ALEXANDRA",
+    "LAST": "YIANNOULIS",
+    "BIRTHDATE": "19790913",
+    "ZIP": "3284"
+  },
+  {
+    "patient_id": "rec-3023-dup-0",
+    "FIRST": "BRIDGET",
+    "LAST": "HAND",
+    "BIRTHDATE": "19391228",
+    "ZIP": "2705"
+  },
+  {
+    "patient_id": "rec-4106-dup-0",
+    "FIRST": "XANTHE",
+    "LAST": "RYAN",
+    "BIRTHDATE": "19030508",
+    "ZIP": "3941"
+  },
+  {
+    "patient_id": "rec-2191-dup-0",
+    "FIRST": "JOSHUA",
+    "LAST": "ARRIBAS",
+    "BIRTHDATE": "19800502",
+    "ZIP": "4086"
+  },
+  {
+    "patient_id": "rec-4282-dup-0",
+    "FIRST": "MAXIN",
+    "LAST": "JOLRLY",
+    "BIRTHDATE": "19330915",
+    "ZIP": "2220"
+  },
+  {
+    "patient_id": "rec-1551-dup-0",
+    "FIRST": "LUCY",
+    "LAST": "REES",
+    "BIRTHDATE": "19230613",
+    "ZIP": "3076"
+  },
+  {
+    "patient_id": "rec-3934-dup-0",
+    "FIRST": "KAI",
+    "LAST": "RACHWAL",
+    "BIRTHDATE": "19100330",
+    "ZIP": "4217"
+  },
+  {
+    "patient_id": "rec-3211-dup-0",
+    "FIRST": "ISAAC",
+    "LAST": "LOEW",
+    "BIRTHDATE": "19880722",
+    "ZIP": "2380"
+  },
+  {
+    "patient_id": "rec-3230-dup-0",
+    "FIRST": "JACQUELINE",
+    "LAST": "MACPHAIL",
+    "BIRTHDATE": "19350403",
+    "ZIP": "2611"
+  },
+  {
+    "patient_id": "rec-1667-dup-0",
+    "FIRST": "GEORGE",
+    "LAST": "ROBERT",
+    "BIRTHDATE": "19400601",
+    "ZIP": "4814"
+  },
+  {
+    "patient_id": "rec-83-dup-0",
+    "FIRST": "JOSHUA",
+    "LAST": "STALNEY",
+    "BIRTHDATE": "19381229",
+    "ZIP": "7320"
+  },
+  {
+    "patient_id": "rec-3079-dup-0",
+    "FIRST": "BENJAMIN",
+    "LAST": "DONALDSON",
+    "BIRTHDATE": "19331111",
+    "ZIP": "2611"
+  },
+  {
+    "patient_id": "rec-3911-dup-0",
+    "FIRST": "RUBY",
+    "LAST": "WARRIOR",
+    "BIRTHDATE": "19550812",
+    "ZIP": "3075"
+  },
+  {
+    "patient_id": "rec-2506-dup-0",
+    "FIRST": "TEAGAN",
+    "LAST": "GALBRAITH",
+    "BIRTHDATE": "19410923",
+    "ZIP": "4413"
+  },
+  {
+    "patient_id": "rec-801-dup-0",
+    "FIRST": "CHELSEA",
+    "LAST": "MCCARTHY",
+    "BIRTHDATE": "19921130",
+    "ZIP": "4007"
+  },
+  {
+    "patient_id": "rec-268-dup-0",
+    "FIRST": "PHOENIX",
+    "LAST": "MASON",
+    "BIRTHDATE": "19630713",
+    "ZIP": "6258"
+  },
+  {
+    "patient_id": "rec-113-dup-0",
+    "FIRST": "LAZNGER",
+    "LAST": "GABRIELLE",
+    "BIRTHDATE": "19800810",
+    "ZIP": "3910"
+  },
+  {
+    "patient_id": "rec-1132-dup-0",
+    "FIRST": "BRIANNA",
+    "LAST": "DIXON",
+    "BIRTHDATE": "19780707",
+    "ZIP": "5097"
+  },
+  {
+    "patient_id": "rec-2386-dup-0",
+    "FIRST": "MITCHELL",
+    "LAST": "HUNTING",
+    "BIRTHDATE": "19050619",
+    "ZIP": "3155"
+  },
+  {
+    "patient_id": "rec-2487-dup-0",
+    "FIRST": "JOANNA",
+    "LAST": "COULSON",
+    "BIRTHDATE": "19530111",
+    "ZIP": "2224"
+  },
+  {
+    "patient_id": "rec-580-dup-0",
+    "FIRST": "NATALIA",
+    "LAST": "MCCATFHY",
+    "BIRTHDATE": "19841123",
+    "ZIP": "6018"
+  },
+  {
+    "patient_id": "rec-515-dup-0",
+    "FIRST": "RUBY",
+    "LAST": "BELLCHAMBERS",
+    "BIRTHDATE": "",
+    "ZIP": "2330"
+  },
+  {
+    "patient_id": "rec-4317-dup-0",
+    "FIRST": "SCOT",
+    "LAST": "BUTERFELD",
+    "BIRTHDATE": "19230731",
+    "ZIP": "2231"
+  },
+  {
+    "patient_id": "rec-2394-dup-0",
+    "FIRST": "ALISA",
+    "LAST": "KADERES",
+    "BIRTHDATE": "19020714",
+    "ZIP": "4514"
+  },
+  {
+    "patient_id": "rec-1327-dup-0",
+    "FIRST": "EMMA",
+    "LAST": "COPPERSTONE",
+    "BIRTHDATE": "19451208",
+    "ZIP": "2166"
+  },
+  {
+    "patient_id": "rec-1172-dup-0",
+    "FIRST": "ELEANOR",
+    "LAST": "LUCKJAN",
+    "BIRTHDATE": "19920704",
+    "ZIP": "4361"
+  },
+  {
+    "patient_id": "rec-3560-dup-0",
+    "FIRST": "TAI",
+    "LAST": "MATTHEWS",
+    "BIRTHDATE": "19120506",
+    "ZIP": "2258"
+  },
+  {
+    "patient_id": "rec-2755-dup-0",
+    "FIRST": "MACZKOWIACK",
+    "LAST": "ROBEFT",
+    "BIRTHDATE": "19030102",
+    "ZIP": "6153"
+  },
+  {
+    "patient_id": "rec-2107-dup-0",
+    "FIRST": "HARRISON",
+    "LAST": "SNELLIN G",
+    "BIRTHDATE": "19410412",
+    "ZIP": "4216"
+  },
+  {
+    "patient_id": "rec-3685-dup-0",
+    "FIRST": "BENJAMIN",
+    "LAST": "LOWE",
+    "BIRTHDATE": "19250611",
+    "ZIP": "6075"
+  },
+  {
+    "patient_id": "rec-4856-dup-0",
+    "FIRST": "JACK",
+    "LAST": "WANG",
+    "BIRTHDATE": "19970913",
+    "ZIP": "2147"
+  },
+  {
+    "patient_id": "rec-4500-dup-0",
+    "FIRST": "ZALI",
+    "LAST": "MCGREGOR",
+    "BIRTHDATE": "19490225",
+    "ZIP": "4307"
+  },
+  {
+    "patient_id": "rec-3694-dup-0",
+    "FIRST": "KYLEE",
+    "LAST": "PENNELL",
+    "BIRTHDATE": "19000320",
+    "ZIP": "4570"
+  },
+  {
+    "patient_id": "rec-1114-dup-0",
+    "FIRST": "MAX",
+    "LAST": "STANLEY",
+    "BIRTHDATE": "19870211",
+    "ZIP": "3095"
+  },
+  {
+    "patient_id": "rec-86-dup-0",
+    "FIRST": "ABBIE",
+    "LAST": "SON",
+    "BIRTHDATE": "19409716",
+    "ZIP": "2866"
+  },
+  {
+    "patient_id": "rec-1753-dup-0",
+    "FIRST": "BRIANNA",
+    "LAST": "RANSON",
+    "BIRTHDATE": "19480409",
+    "ZIP": "4261"
+  },
+  {
+    "patient_id": "rec-655-dup-0",
+    "FIRST": "KEELE Y",
+    "LAST": "HERON",
+    "BIRTHDATE": "19191230",
+    "ZIP": "3012"
+  },
+  {
+    "patient_id": "rec-2791-dup-0",
+    "FIRST": "HAWES",
+    "LAST": "ELLA",
+    "BIRTHDATE": "19100115",
+    "ZIP": "3195"
+  },
+  {
+    "patient_id": "rec-1276-dup-0",
+    "FIRST": "ABBEY",
+    "LAST": "PARFILO",
+    "BIRTHDATE": "19891112",
+    "ZIP": "2065"
+  },
+  {
+    "patient_id": "rec-255-dup-0",
+    "FIRST": "DANTE",
+    "LAST": "CAMPBELL",
+    "BIRTHDATE": "19641106",
+    "ZIP": "2572"
+  },
+  {
+    "patient_id": "rec-1385-dup-0",
+    "FIRST": "ELTON",
+    "LAST": "BISHOP",
+    "BIRTHDATE": "",
+    "ZIP": "3223"
+  },
+  {
+    "patient_id": "rec-1005-dup-0",
+    "FIRST": "MICAH",
+    "LAST": "GREEHN",
+    "BIRTHDATE": "19911228",
+    "ZIP": "4502"
+  },
+  {
+    "patient_id": "rec-4572-dup-0",
+    "FIRST": "LACHLAN",
+    "LAST": "RED",
+    "BIRTHDATE": "19600906",
+    "ZIP": "2611"
+  },
+  {
+    "patient_id": "rec-4510-dup-0",
+    "FIRST": "NOAH",
+    "LAST": "WHIET",
+    "BIRTHDATE": "19041018",
+    "ZIP": "2119"
+  },
+  {
+    "patient_id": "rec-2251-dup-0",
+    "FIRST": "JOSHUA",
+    "LAST": "CROUCH",
+    "BIRTHDATE": "19700216",
+    "ZIP": "2327"
+  },
+  {
+    "patient_id": "rec-3901-dup-0",
+    "FIRST": "SHANE",
+    "LAST": "GOLDSWORTHY",
+    "BIRTHDATE": "19111223",
+    "ZIP": "6052"
+  },
+  {
+    "patient_id": "rec-4870-dup-0",
+    "FIRST": "CARLIN",
+    "LAST": "MUNFORTI",
+    "BIRTHDATE": "19241024",
+    "ZIP": "2140"
+  },
+  {
+    "patient_id": "rec-179-dup-0",
+    "FIRST": "",
+    "LAST": "BRAITHWAITE",
+    "BIRTHDATE": "19740815",
+    "ZIP": "5051"
+  },
+  {
+    "patient_id": "rec-4502-dup-0",
+    "FIRST": "SCOTT",
+    "LAST": "RUDD",
+    "BIRTHDATE": "19600086",
+    "ZIP": "2617"
+  },
+  {
+    "patient_id": "rec-2012-dup-0",
+    "FIRST": "RILEY",
+    "LAST": "WHIE",
+    "BIRTHDATE": "19941028",
+    "ZIP": "3064"
+  },
+  {
+    "patient_id": "rec-3715-dup-0",
+    "FIRST": "JESSICA",
+    "LAST": "DIXON",
+    "BIRTHDATE": "19281113",
+    "ZIP": "3556"
+  },
+  {
+    "patient_id": "rec-4442-dup-0",
+    "FIRST": "KADIN",
+    "LAST": "CROSSWELL",
+    "BIRTHDATE": "19410715",
+    "ZIP": "2070"
+  },
+  {
+    "patient_id": "rec-4672-dup-0",
+    "FIRST": "TIMOTHY",
+    "LAST": "BISHOP",
+    "BIRTHDATE": "19771008",
+    "ZIP": "2168"
+  },
+  {
+    "patient_id": "rec-2047-dup-0",
+    "FIRST": "BELINDA",
+    "LAST": "DE GENNARO",
+    "BIRTHDATE": "19210814",
+    "ZIP": "6030"
+  },
+  {
+    "patient_id": "rec-3581-dup-0",
+    "FIRST": "HOOVER",
+    "LAST": "ETHAN",
+    "BIRTHDATE": "19920703",
+    "ZIP": "2219"
+  },
+  {
+    "patient_id": "rec-509-dup-0",
+    "FIRST": "BENJAMIN",
+    "LAST": "GREEN",
+    "BIRTHDATE": "",
+    "ZIP": "2905"
+  },
+  {
+    "patient_id": "rec-1430-dup-0",
+    "FIRST": "WILLOW",
+    "LAST": "GOWLING",
+    "BIRTHDATE": "19690421",
+    "ZIP": "4579"
+  },
+  {
+    "patient_id": "rec-661-dup-0",
+    "FIRST": "CAITLN",
+    "LAST": "PORTLOCK",
+    "BIRTHDATE": "19110812",
+    "ZIP": "4503"
+  },
+  {
+    "patient_id": "rec-468-dup-0",
+    "FIRST": "CONNOR",
+    "LAST": "ARDA",
+    "BIRTHDATE": "19750417",
+    "ZIP": "2530"
+  },
+  {
+    "patient_id": "rec-896-dup-0",
+    "FIRST": "ELEANOR",
+    "LAST": "KLEMM",
+    "BIRTHDATE": "19771109",
+    "ZIP": "2122"
+  },
+  {
+    "patient_id": "rec-1984-dup-0",
+    "FIRST": "TRAVIS",
+    "LAST": "WHALE",
+    "BIRTHDATE": "19320724",
+    "ZIP": "3976"
+  },
+  {
+    "patient_id": "rec-3394-dup-0",
+    "FIRST": "FINLAY",
+    "LAST": "EMIILY",
+    "BIRTHDATE": "19000801",
+    "ZIP": "3400"
+  },
+  {
+    "patient_id": "rec-545-dup-0",
+    "FIRST": "TARA",
+    "LAST": "PLOVANIC",
+    "BIRTHDATE": "19600401",
+    "ZIP": "2747"
+  },
+  {
+    "patient_id": "rec-2999-dup-0",
+    "FIRST": "PARIS",
+    "LAST": "NEGREIN",
+    "BIRTHDATE": "19620726",
+    "ZIP": "2145"
+  },
+  {
+    "patient_id": "rec-1941-dup-0",
+    "FIRST": "",
+    "LAST": "CAMPBELL",
+    "BIRTHDATE": "",
+    "ZIP": "6030"
+  },
+  {
+    "patient_id": "rec-4787-dup-0",
+    "FIRST": "VANESSA",
+    "LAST": "MORRISON",
+    "BIRTHDATE": "19951015",
+    "ZIP": "5113"
+  },
+  {
+    "patient_id": "rec-1859-dup-0",
+    "FIRST": "ANGIE",
+    "LAST": "ARBUCKLE",
+    "BIRTHDATE": "19890525",
+    "ZIP": "4808"
+  },
+  {
+    "patient_id": "rec-2548-dup-0",
+    "FIRST": "PORTIA",
+    "LAST": "BANDTE",
+    "BIRTHDATE": "19800709",
+    "ZIP": "3084"
+  },
+  {
+    "patient_id": "rec-3769-dup-0",
+    "FIRST": "HERBERT",
+    "LAST": "JASPER",
+    "BIRTHDATE": "19640905",
+    "ZIP": "6163"
+  },
+  {
+    "patient_id": "rec-45-dup-0",
+    "FIRST": "ADAM",
+    "LAST": "COLEMAN",
+    "BIRTHDATE": "19491208",
+    "ZIP": "2795"
+  },
+  {
+    "patient_id": "rec-2880-dup-0",
+    "FIRST": "PATERSON",
+    "LAST": "EMIILY",
+    "BIRTHDATE": "19840318",
+    "ZIP": "5157"
+  },
+  {
+    "patient_id": "rec-27-dup-0",
+    "FIRST": "ANGELINA",
+    "LAST": "CAMPBELL",
+    "BIRTHDATE": "19531108",
+    "ZIP": "6352"
+  },
+  {
+    "patient_id": "rec-1441-dup-0",
+    "FIRST": "HARRY",
+    "LAST": "BLAKE",
+    "BIRTHDATE": "19400401",
+    "ZIP": "3073"
+  },
+  {
+    "patient_id": "rec-323-dup-0",
+    "FIRST": "PETA",
+    "LAST": "TARSISSI",
+    "BIRTHDATE": "19641102",
+    "ZIP": "2328"
+  },
+  {
+    "patient_id": "rec-4766-dup-0",
+    "FIRST": "SAMARA",
+    "LAST": "CAMPBELL",
+    "BIRTHDATE": "19010604",
+    "ZIP": "3136"
+  },
+  {
+    "patient_id": "rec-2242-dup-0",
+    "FIRST": "MICHAEL",
+    "LAST": "SHEPHERD",
+    "BIRTHDATE": "19301008",
+    "ZIP": "3378"
+  },
+  {
+    "patient_id": "rec-3168-dup-0",
+    "FIRST": "HAYLEY",
+    "LAST": "BISHOP",
+    "BIRTHDATE": "19210517",
+    "ZIP": "4163"
+  },
+  {
+    "patient_id": "rec-2908-dup-0",
+    "FIRST": "MICHAEL",
+    "LAST": "PLESSNITZER",
+    "BIRTHDATE": "19800518",
+    "ZIP": "3023"
+  },
+  {
+    "patient_id": "rec-737-dup-0",
+    "FIRST": "HANNAH",
+    "LAST": "LIAUDINSKAS",
+    "BIRTHDATE": "19130526",
+    "ZIP": "2829"
+  },
+  {
+    "patient_id": "rec-1357-dup-0",
+    "FIRST": "TIARNA",
+    "LAST": "LAPIENIS",
+    "BIRTHDATE": "19971203",
+    "ZIP": "6027"
+  },
+  {
+    "patient_id": "rec-3384-dup-0",
+    "FIRST": "GEORGE",
+    "LAST": "SHERIFF",
+    "BIRTHDATE": "19650627",
+    "ZIP": "4121"
+  },
+  {
+    "patient_id": "rec-2488-dup-0",
+    "FIRST": "BREE",
+    "LAST": "BOASE",
+    "BIRTHDATE": "19210614",
+    "ZIP": "2087"
+  },
+  {
+    "patient_id": "rec-2838-dup-0",
+    "FIRST": "JESSXIA",
+    "LAST": "WISEMAN",
+    "BIRTHDATE": "19641123",
+    "ZIP": "2018"
+  },
+  {
+    "patient_id": "rec-4082-dup-0",
+    "FIRST": "CAITLIN",
+    "LAST": "DOMINEY",
+    "BIRTHDATE": "19761113",
+    "ZIP": "6018"
+  },
+  {
+    "patient_id": "rec-1641-dup-0",
+    "FIRST": "CATHERINE",
+    "LAST": "DOLZAN",
+    "BIRTHDATE": "19441222",
+    "ZIP": "2615"
+  },
+  {
+    "patient_id": "rec-3682-dup-0",
+    "FIRST": "AMY",
+    "LAST": "DRZEZDZON",
+    "BIRTHDATE": "19000219",
+    "ZIP": "6100"
+  },
+  {
+    "patient_id": "rec-3843-dup-0",
+    "FIRST": "TALIA",
+    "LAST": "BRABLE",
+    "BIRTHDATE": "19950423",
+    "ZIP": "5074"
+  },
+  {
+    "patient_id": "rec-1485-dup-0",
+    "FIRST": "JOSHUA",
+    "LAST": "LOCK",
+    "BIRTHDATE": "19490619",
+    "ZIP": "6163"
+  },
+  {
+    "patient_id": "rec-4666-dup-0",
+    "FIRST": "JOHN-PAUL",
+    "LAST": "PRA",
+    "BIRTHDATE": "19800811",
+    "ZIP": "4737"
+  },
+  {
+    "patient_id": "rec-2638-dup-0",
+    "FIRST": "JORDAN",
+    "LAST": "MCMULLEN",
+    "BIRTHDATE": "19291225",
+    "ZIP": "3579"
+  },
+  {
+    "patient_id": "rec-4376-dup-0",
+    "FIRST": "LIAM",
+    "LAST": "DROUGAS",
+    "BIRTHDATE": "19670112",
+    "ZIP": "2560"
+  },
+  {
+    "patient_id": "rec-2643-dup-0",
+    "FIRST": "JAYDE",
+    "LAST": "ENEBXERG",
+    "BIRTHDATE": "19750318",
+    "ZIP": "6163"
+  },
+  {
+    "patient_id": "rec-3393-dup-0",
+    "FIRST": "",
+    "LAST": "REIDZ",
+    "BIRTHDATE": "19130312",
+    "ZIP": "3582"
+  },
+  {
+    "patient_id": "rec-4155-dup-0",
+    "FIRST": "ELLA",
+    "LAST": "WEDMAIER",
+    "BIRTHDATE": "19410630",
+    "ZIP": "2020"
+  },
+  {
+    "patient_id": "rec-2388-dup-0",
+    "FIRST": "",
+    "LAST": "MILLA",
+    "BIRTHDATE": "19580204",
+    "ZIP": "3463"
+  },
+  {
+    "patient_id": "rec-2302-dup-0",
+    "FIRST": "LACHLAN",
+    "LAST": "PACEY",
+    "BIRTHDATE": "19711111",
+    "ZIP": "2770"
+  },
+  {
+    "patient_id": "rec-3398-dup-0",
+    "FIRST": "KELSEY",
+    "LAST": "DEARING",
+    "BIRTHDATE": "19400117",
+    "ZIP": "1409"
+  },
+  {
+    "patient_id": "rec-4275-dup-0",
+    "FIRST": "ISOBEL",
+    "LAST": "BURNELL",
+    "BIRTHDATE": "19900603",
+    "ZIP": "5680"
+  },
+  {
+    "patient_id": "rec-4757-dup-0",
+    "FIRST": "DILLOQN",
+    "LAST": "CRANEFIELD",
+    "BIRTHDATE": "19601109",
+    "ZIP": "2650"
+  },
+  {
+    "patient_id": "rec-2101-dup-0",
+    "FIRST": "HERBERT",
+    "LAST": "TAHLIA",
+    "BIRTHDATE": "19790724",
+    "ZIP": "3840"
+  },
+  {
+    "patient_id": "rec-1493-dup-0",
+    "FIRST": "EBONJIE",
+    "LAST": "QUITON",
+    "BIRTHDATE": "19781228",
+    "ZIP": "3910"
+  },
+  {
+    "patient_id": "rec-3790-dup-0",
+    "FIRST": "MELIND",
+    "LAST": "TUCKWELL",
+    "BIRTHDATE": "19961127",
+    "ZIP": "2219"
+  },
+  {
+    "patient_id": "rec-2682-dup-0",
+    "FIRST": "TAYLOR",
+    "LAST": "BEVIS",
+    "BIRTHDATE": "19270430",
+    "ZIP": "3177"
+  },
+  {
+    "patient_id": "rec-4988-dup-0",
+    "FIRST": "SETH",
+    "LAST": "TAUJ",
+    "BIRTHDATE": "19490904",
+    "ZIP": "5201"
+  },
+  {
+    "patient_id": "rec-7-dup-0",
+    "FIRST": "ANGUS",
+    "LAST": "SILVESTRO",
+    "BIRTHDATE": "19560720",
+    "ZIP": "3137"
+  },
+  {
+    "patient_id": "rec-1298-dup-0",
+    "FIRST": "TALI AH",
+    "LAST": "RYAVN",
+    "BIRTHDATE": "19950105",
+    "ZIP": "3805"
+  },
+  {
+    "patient_id": "rec-2009-dup-0",
+    "FIRST": "GEORGE",
+    "LAST": "MEANEY",
+    "BIRTHDATE": "19320703",
+    "ZIP": "4060"
+  },
+  {
+    "patient_id": "rec-3310-dup-0",
+    "FIRST": "TRISTAN",
+    "LAST": "LOMBRDI",
+    "BIRTHDATE": "19280422",
+    "ZIP": "4171"
+  },
+  {
+    "patient_id": "rec-2781-dup-0",
+    "FIRST": "EMMA",
+    "LAST": "MADIGAN",
+    "BIRTHDATE": "19871218",
+    "ZIP": "0820"
+  },
+  {
+    "patient_id": "rec-4335-dup-0",
+    "FIRST": "ELANA",
+    "LAST": "WIECHCE",
+    "BIRTHDATE": "19190515",
+    "ZIP": "4077"
+  },
+  {
+    "patient_id": "rec-3397-dup-0",
+    "FIRST": "INDIANA",
+    "LAST": "GOODE",
+    "BIRTHDATE": "19420313",
+    "ZIP": "3183"
+  },
+  {
+    "patient_id": "rec-1141-dup-0",
+    "FIRST": "JAKC",
+    "LAST": "CARUCRO",
+    "BIRTHDATE": "19000604",
+    "ZIP": "6275"
+  },
+  {
+    "patient_id": "rec-4528-dup-0",
+    "FIRST": "JEAN-CLAUDE",
+    "LAST": "RYAN",
+    "BIRTHDATE": "19150420",
+    "ZIP": "3736"
+  },
+  {
+    "patient_id": "rec-4627-dup-0",
+    "FIRST": "JULIANA",
+    "LAST": "WATKIN",
+    "BIRTHDATE": "19710311",
+    "ZIP": "4032"
+  },
+  {
+    "patient_id": "rec-1119-dup-0",
+    "FIRST": "RACHLE",
+    "LAST": "GEORFE",
+    "BIRTHDATE": "19910224",
+    "ZIP": "6008"
+  },
+  {
+    "patient_id": "rec-2165-dup-0",
+    "FIRST": "MATTHEWS",
+    "LAST": "HOLLY",
+    "BIRTHDATE": "19610114",
+    "ZIP": "6158"
+  },
+  {
+    "patient_id": "rec-250-dup-0",
+    "FIRST": "LAUREN",
+    "LAST": "SHACK",
+    "BIRTHDATE": "19590103",
+    "ZIP": "4740"
+  },
+  {
+    "patient_id": "rec-1230-dup-0",
+    "FIRST": "KATE",
+    "LAST": "TANTSCHEV",
+    "BIRTHDATE": "19870422",
+    "ZIP": "5148"
+  },
+  {
+    "patient_id": "rec-4038-dup-0",
+    "FIRST": "NATHAN",
+    "LAST": "CANNELK",
+    "BIRTHDATE": "19000823",
+    "ZIP": "2570"
+  },
+  {
+    "patient_id": "rec-3430-dup-0",
+    "FIRST": "SOPHIE",
+    "LAST": "THREDGOLD",
+    "BIRTHDATE": "19830705",
+    "ZIP": "6210"
+  },
+  {
+    "patient_id": "rec-3001-dup-0",
+    "FIRST": "JOEL",
+    "LAST": "BADEGR",
+    "BIRTHDATE": "19791106",
+    "ZIP": "4807"
+  },
+  {
+    "patient_id": "rec-1304-dup-0",
+    "FIRST": "SARAH",
+    "LAST": "PATERSON",
+    "BIRTHDATE": "19011215",
+    "ZIP": "2784"
+  },
+  {
+    "patient_id": "rec-4952-dup-0",
+    "FIRST": "MADALYN",
+    "LAST": "KORFIA",
+    "BIRTHDATE": "19690312",
+    "ZIP": "2174"
+  },
+  {
+    "patient_id": "rec-4455-dup-0",
+    "FIRST": "KAELA",
+    "LAST": "GREEN",
+    "BIRTHDATE": "19620825",
+    "ZIP": "4670"
+  },
+  {
+    "patient_id": "rec-4270-dup-0",
+    "FIRST": "FINLAY",
+    "LAST": "BEGHANY",
+    "BIRTHDATE": "19660601",
+    "ZIP": "2111"
+  },
+  {
+    "patient_id": "rec-4713-dup-0",
+    "FIRST": "CHANNING",
+    "LAST": "HAKQ",
+    "BIRTHDATE": "19190425",
+    "ZIP": "6405"
+  },
+  {
+    "patient_id": "rec-1711-dup-0",
+    "FIRST": "ANDREW",
+    "LAST": "WANG",
+    "BIRTHDATE": "19260203",
+    "ZIP": "2795"
+  },
+  {
+    "patient_id": "rec-283-dup-0",
+    "FIRST": "JENNA",
+    "LAST": "SHJW",
+    "BIRTHDATE": "19060322",
+    "ZIP": "3111"
+  },
+  {
+    "patient_id": "rec-4165-dup-0",
+    "FIRST": "",
+    "LAST": "ARAUJO",
+    "BIRTHDATE": "19140124",
+    "ZIP": "2302"
+  },
+  {
+    "patient_id": "rec-2086-dup-0",
+    "FIRST": "CHELESA",
+    "LAST": "SITARENOS",
+    "BIRTHDATE": "19470522",
+    "ZIP": "2611"
+  },
+  {
+    "patient_id": "rec-4956-dup-0",
+    "FIRST": "KYLE",
+    "LAST": "GRBOVAC",
+    "BIRTHDATE": "19821227",
+    "ZIP": "3094"
+  },
+  {
+    "patient_id": "rec-3442-dup-0",
+    "FIRST": "WILLAIM",
+    "LAST": "FRAHN",
+    "BIRTHDATE": "19500602",
+    "ZIP": "4740"
+  },
+  {
+    "patient_id": "rec-3883-dup-0",
+    "FIRST": "AMBER",
+    "LAST": "WEBB",
+    "BIRTHDATE": "19920815",
+    "ZIP": "3777"
+  },
+  {
+    "patient_id": "rec-4186-dup-0",
+    "FIRST": "GEORGIA",
+    "LAST": "BEAMS",
+    "BIRTHDATE": "19701121",
+    "ZIP": "2116"
+  },
+  {
+    "patient_id": "rec-1294-dup-0",
+    "FIRST": "RIDDELL",
+    "LAST": "JARED",
+    "BIRTHDATE": "19430121",
+    "ZIP": "3015"
+  },
+  {
+    "patient_id": "rec-4551-dup-0",
+    "FIRST": "JOSHUA",
+    "LAST": "STUBX",
+    "BIRTHDATE": "19580212",
+    "ZIP": "3071"
+  },
+  {
+    "patient_id": "rec-1273-dup-0",
+    "FIRST": "KAN",
+    "LAST": "MARKIJEVIC",
+    "BIRTHDATE": "19310315",
+    "ZIP": "2452"
+  },
+  {
+    "patient_id": "rec-1405-dup-0",
+    "FIRST": "SOPHUE",
+    "LAST": "TERTIPIS",
+    "BIRTHDATE": "19490918",
+    "ZIP": "2304"
+  },
+  {
+    "patient_id": "rec-3210-dup-0",
+    "FIRST": "ZACHARY",
+    "LAST": "CROKER",
+    "BIRTHDATE": "19630415",
+    "ZIP": "3143"
+  },
+  {
+    "patient_id": "rec-4350-dup-0",
+    "FIRST": "ANEKA",
+    "LAST": "MILBURN",
+    "BIRTHDATE": "19171108",
+    "ZIP": "2715"
+  },
+  {
+    "patient_id": "rec-4732-dup-0",
+    "FIRST": "TILLR",
+    "LAST": "ROBERT",
+    "BIRTHDATE": "19590714",
+    "ZIP": "2540"
+  },
+  {
+    "patient_id": "rec-1809-dup-0",
+    "FIRST": "SOPHIE",
+    "LAST": "BALLANTYNE",
+    "BIRTHDATE": "19111219",
+    "ZIP": "3223"
+  },
+  {
+    "patient_id": "rec-973-dup-0",
+    "FIRST": "MACKENZIE",
+    "LAST": "REID",
+    "BIRTHDATE": "19550203",
+    "ZIP": "2233"
+  },
+  {
+    "patient_id": "rec-2644-dup-0",
+    "FIRST": "SEAN",
+    "LAST": "BAMMANT",
+    "BIRTHDATE": "19650509",
+    "ZIP": "2145"
+  },
+  {
+    "patient_id": "rec-4836-dup-0",
+    "FIRST": "MADDISON",
+    "LAST": "WEIDENHOFER",
+    "BIRTHDATE": "19200802",
+    "ZIP": "2584"
+  },
+  {
+    "patient_id": "rec-14-dup-0",
+    "FIRST": "GARNETT",
+    "LAST": "RAQUEL",
+    "BIRTHDATE": "19280505",
+    "ZIP": "2025"
+  },
+  {
+    "patient_id": "rec-3615-dup-0",
+    "FIRST": "ALESSANDRA",
+    "LAST": "VAN GROESEN",
+    "BIRTHDATE": "",
+    "ZIP": "3040"
+  },
+  {
+    "patient_id": "rec-4006-dup-0",
+    "FIRST": "MACKEZI",
+    "LAST": "DOGG",
+    "BIRTHDATE": "19710709",
+    "ZIP": "2259"
+  },
+  {
+    "patient_id": "rec-2005-dup-0",
+    "FIRST": "FINN",
+    "LAST": "ECKERSLEY-MASLIN",
+    "BIRTHDATE": "19360522",
+    "ZIP": "6564"
+  },
+  {
+    "patient_id": "rec-3445-dup-0",
+    "FIRST": "JOSHAU",
+    "LAST": "WHITUE",
+    "BIRTHDATE": "19611206",
+    "ZIP": "2280"
+  },
+  {
+    "patient_id": "rec-2283-dup-0",
+    "FIRST": "MADELEINE",
+    "LAST": "NEVIN",
+    "BIRTHDATE": "19230620",
+    "ZIP": "2092"
+  },
+  {
+    "patient_id": "rec-3155-dup-0",
+    "FIRST": "BENJAMIN",
+    "LAST": "CAMPBELL",
+    "BIRTHDATE": "19870227",
+    "ZIP": "2300"
+  },
+  {
+    "patient_id": "rec-1238-dup-0",
+    "FIRST": "JOEL",
+    "LAST": "LONDESBOROUGH",
+    "BIRTHDATE": "19480110",
+    "ZIP": "5606"
+  },
+  {
+    "patient_id": "rec-2793-dup-0",
+    "FIRST": "BRAIDEN",
+    "LAST": "PARR",
+    "BIRTHDATE": "19960327",
+    "ZIP": "2444"
+  },
+  {
+    "patient_id": "rec-542-dup-0",
+    "FIRST": "CLARKE",
+    "LAST": "TIAHNEE",
+    "BIRTHDATE": "19790215",
+    "ZIP": "7000"
+  },
+  {
+    "patient_id": "rec-3844-dup-0",
+    "FIRST": "LUKE",
+    "LAST": "WOTTON",
+    "BIRTHDATE": "19780117",
+    "ZIP": "3198"
+  },
+  {
+    "patient_id": "rec-3552-dup-0",
+    "FIRST": "BELLA",
+    "LAST": "",
+    "BIRTHDATE": "19620712",
+    "ZIP": "3981"
+  },
+  {
+    "patient_id": "rec-3754-dup-0",
+    "FIRST": "JOSHUA",
+    "LAST": "MOODY",
+    "BIRTHDATE": "19580620",
+    "ZIP": "2304"
+  },
+  {
+    "patient_id": "rec-4814-dup-0",
+    "FIRST": "BEN",
+    "LAST": "CONICK",
+    "BIRTHDATE": "19760130",
+    "ZIP": "3108"
+  },
+  {
+    "patient_id": "rec-4348-dup-0",
+    "FIRST": "",
+    "LAST": "NEVILLE",
+    "BIRTHDATE": "19730731",
+    "ZIP": "3875"
+  },
+  {
+    "patient_id": "rec-699-dup-0",
+    "FIRST": "FELICITY",
+    "LAST": "",
+    "BIRTHDATE": "19421105",
+    "ZIP": "6726"
+  },
+  {
+    "patient_id": "rec-2978-dup-0",
+    "FIRST": "NATALIA",
+    "LAST": "BAJIC",
+    "BIRTHDATE": "19370101",
+    "ZIP": "3977"
+  },
+  {
+    "patient_id": "rec-407-dup-0",
+    "FIRST": "RILEY",
+    "LAST": "REE",
+    "BIRTHDATE": "19700922",
+    "ZIP": "5162"
+  },
+  {
+    "patient_id": "rec-663-dup-0",
+    "FIRST": "DEAN",
+    "LAST": "WISEMAN",
+    "BIRTHDATE": "19740808",
+    "ZIP": "4305"
+  },
+  {
+    "patient_id": "rec-1154-dup-0",
+    "FIRST": "GRACNIE",
+    "LAST": "CROOK",
+    "BIRTHDATE": "19360323",
+    "ZIP": "4198"
+  },
+  {
+    "patient_id": "rec-554-dup-0",
+    "FIRST": "DOMENIQUE",
+    "LAST": "ALVES",
+    "BIRTHDATE": "19490813",
+    "ZIP": "7017"
+  },
+  {
+    "patient_id": "rec-2395-dup-0",
+    "FIRST": "JACINA",
+    "LAST": "FRENCHAM",
+    "BIRTHDATE": "",
+    "ZIP": "3074"
+  },
+  {
+    "patient_id": "rec-531-dup-0",
+    "FIRST": "KYLE",
+    "LAST": "RUDD",
+    "BIRTHDATE": "19590521",
+    "ZIP": "5158"
+  },
+  {
+    "patient_id": "rec-1893-dup-0",
+    "FIRST": "CREAGH",
+    "LAST": "SOPHIE",
+    "BIRTHDATE": "19221207",
+    "ZIP": "5108"
+  },
+  {
+    "patient_id": "rec-813-dup-0",
+    "FIRST": "TANAR",
+    "LAST": "HUXLEY",
+    "BIRTHDATE": "19700512",
+    "ZIP": "2064"
+  },
+  {
+    "patient_id": "rec-1416-dup-0",
+    "FIRST": "ISABELLA",
+    "LAST": "BERRESFORD",
+    "BIRTHDATE": "19860819",
+    "ZIP": "7330"
+  }
+]

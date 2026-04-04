@@ -6,3 +6,8 @@ cryptography
 tqdm
 clkhash
 anonlink
+torch
+scikit-learn
+joblib
+fastapi
+uvicorn
