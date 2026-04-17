@@ -135,16 +135,4 @@ If you want the fast matrix N×N evaluation, `evaluate.py` contains a `run_rigor
 - The demo intentionally keeps raw records in memory (`LOCAL_RECORDS`) at the hospital node; this is **by design** to simulate zero‑trust/locality (records are not persisted by the node across restarts).
 - The matchmaker is stateless and routes tokens only. The project includes ZKP verification logic in its design and placeholders for PQC vault flows; review `matchmaker_node.py` and `pprl_demo/` docs for implemented details.
 
-## 9) Contribution, citation, and contact
-If you use or build on this work for academic purposes, cite the project/paper and include the authors: Dhruv Dhoundiyal and Chintu Kadian, VIT Chennai.
 
-For questions or to contribute, open an issue or contact the authors by email:
-- dhruv.dhoundiyal2023@vitstudent.ac.in
-- chintu.kadian2023@vitstudent.ac.in
-
-## 10) License
-Add your preferred license file (`LICENSE`). If you want a recommended license for academic prototypes, consider the MIT license or an OSI‑approved permissive license.
-
----
-
-Happy to add a short `docker-compose.yml` to run the matchmaker + 3 hospital nodes + frontend, or to add CI scripts or a quick-run script that launches all services concurrently. Which would you like next?
