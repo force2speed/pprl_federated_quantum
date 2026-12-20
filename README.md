@@ -66,19 +66,16 @@ npm run dev
 The Vite dev server typically shows the local URL (e.g. `http://localhost:8080`).
 
 ## 2) Generate / prepare datasets
-Two helper scripts exist in `pprl_demo/`:
-- `generate_data.py` — downloads FEBRL dataset (recordlinkage) and exposes raw frames.
-- `generate_chaos_data.py` — builds the expanded baseline (`clean_patient_data_expanded.csv`) and the Compound Chaos dataset (`chaos_patient_data.csv`).
+The repository includes two 500-record FEBRL files for the benchmark. To regenerate them, `pprl_demo/generate_data.py` downloads FEBRL4 and writes `hospital_a_academic.json` and `hospital_b_academic.json`.
 
 Run (from `pprl_demo` venv):
 
 ```bash
-py generate_chaos_data.py
+python generate_data.py
 ```
 
 Notes:
-- `generate_chaos_data.py` will create `clean_patient_data_expanded.csv` and `chaos_patient_data.csv`.
-- If `recordlinkage` is missing, install it in the venv: `pip install recordlinkage`.
+- Regenerating the files requires the optional `recordlinkage` package: `pip install recordlinkage`.
 
 ## 3) Backend notes (what each service does)
 - `hospital_node.py`
@@ -103,15 +100,15 @@ npm run dev   # start dev server
 ```
 
 ## 5) Evaluation & metrics
-- `evaluate.py` computes latent embeddings for the clean vs chaos datasets and performs a threshold sweep (τ ∈ [0.80, 0.99]). It prints Recall, Precision, and F1 for each tested threshold and indicates the empirically optimal threshold (0.95).
+- `benchmark.py` trains reconstruction-only, adversarial, contrastive, and full-loss F-SDAE configurations, then reports pairwise Recall, Precision, and F1 over the bundled A/B records. The default cosine threshold is 0.95.
 
-Run the evaluator from within the `pprl_demo` venv:
+Run from the `pprl_demo` directory:
 
 ```bash
-py evaluate.py
+python benchmark.py --epochs 10 --threshold 0.95
 ```
 
-If you want the fast matrix N×N evaluation, `evaluate.py` contains a `run_rigorous_evaluation()` mode which computes the full cosine similarity matrix and reports TP/FP/FN/TN counts (may be heavy on memory for very large datasets).
+The reported values are calculated from the checked-in FEBRL sample and may differ from results in the paper.
 
 ## 6) Key files (where to look)
 - `pprl_demo/`
@@ -119,9 +116,8 @@ If you want the fast matrix N×N evaluation, `evaluate.py` contains a `run_rigor
   - `matchmaker_node.py` — matchmaker / aggregator (broadcast router)
   - `models.py` — Pydantic schemas shared across services
   - `federated_transformation.py` — F‑SDAE model and helpers
-  - `generate_chaos_data.py` — dataset generator for Compound Chaos
-  - `generate_data.py` — FEBRL fetcher
-  - `evaluate.py` — evaluation and threshold sweep scripts
+  - `generate_data.py` — FEBRL4 data fetcher
+  - `benchmark.py` — F-SDAE loss-term ablation and pairwise metrics
   - `global_model.pth` and `vectorizer.pkl` — trained model & vectorizer (required for inference)
 - `QUANTUM/client2/` — React/TypeScript frontend; `src/pages/DiscoveryPage.tsx` is the main discovery UI
 

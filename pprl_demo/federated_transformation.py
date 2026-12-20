@@ -1,7 +1,6 @@
 import torch
 import torch.nn as nn
 import torch.optim as optim
-import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 import joblib
 import torch.nn.functional as F
@@ -44,17 +43,45 @@ def corrupt_batch(tensor, dropout_rate=0.25):
     mask = (torch.rand(tensor.shape, device=tensor.device) > dropout_rate).float()
     return tensor * mask
 
-def train_local_model(model, data, epochs=10):
+def supervised_contrastive_loss(embeddings, labels, temperature=0.07):
+    labels = labels.reshape(-1, 1)
+    if embeddings.size(0) < 2:
+        return embeddings.new_zeros(())
+
+    logits = embeddings @ embeddings.T / temperature
+    logits = logits - logits.max(dim=1, keepdim=True).values.detach()
+    non_self = ~torch.eye(embeddings.size(0), dtype=torch.bool, device=embeddings.device)
+    positives = labels.eq(labels.T) & non_self
+    valid_anchors = positives.any(dim=1)
+    if not valid_anchors.any():
+        return embeddings.new_zeros(())
+
+    exp_logits = torch.exp(logits) * non_self
+    log_prob = logits - torch.log(exp_logits.sum(dim=1, keepdim=True).clamp_min(1e-12))
+    positive_log_prob = (log_prob * positives).sum(dim=1) / positives.sum(dim=1).clamp_min(1)
+    return -positive_log_prob[valid_anchors].mean()
+
+
+def train_local_model(
+    model,
+    data,
+    epochs=10,
+    labels=None,
+    adversarial_weight=0.0,
+    contrastive_weight=0.0,
+):
     optimizer = optim.Adam(model.parameters(), lr=0.001)
     criterion = nn.MSELoss() 
     model.train()
     
-    dataset = TensorDataset(data)
+    tensors = (data,) if labels is None else (data, labels)
+    dataset = TensorDataset(*tensors)
     loader = DataLoader(dataset, batch_size=32, shuffle=True)
     
     for epoch in range(epochs):
         for batch_data in loader:
             batch = batch_data[0]
+            batch_labels = batch_data[1] if labels is not None else None
             corrupted_batch = corrupt_batch(batch, dropout_rate=0.25)
             
             optimizer.zero_grad()
@@ -62,6 +89,35 @@ def train_local_model(model, data, epochs=10):
             
             # Standard reconstruction loss AGAINST the ORIGINAL uncorrupted batch
             loss_mse = criterion(reconstruction, batch)
+            loss = loss_mse
+
+            if adversarial_weight:
+                permutation = torch.randperm(batch.size(0), device=batch.device)
+                interpolation = torch.rand(batch.size(0), 1, device=batch.device)
+                interpolated_embedding = F.normalize(
+                    interpolation * embedding
+                    + (1.0 - interpolation) * embedding[permutation],
+                    p=2,
+                    dim=1,
+                )
+                interpolated_target = (
+                    interpolation * batch
+                    + (1.0 - interpolation) * batch[permutation]
+                )
+                interpolated_reconstruction = model.decoder(interpolated_embedding)
+                loss_interpolation = criterion(
+                    interpolated_reconstruction, interpolated_target
+                )
+                loss = loss + adversarial_weight * loss_interpolation
+
+            if contrastive_weight and batch_labels is not None:
+                clean_embedding, _ = model(batch)
+                paired_embeddings = torch.cat((embedding, clean_embedding), dim=0)
+                paired_labels = torch.cat((batch_labels, batch_labels), dim=0)
+                loss_contrastive = supervised_contrastive_loss(
+                    paired_embeddings, paired_labels
+                )
+                loss = loss + contrastive_weight * loss_contrastive
             
             # Spread Loss (Cosine Variance Penalty) to prevent Hypersphere collapse
             # This forces the patient vectors to actually spread out on the sphere
@@ -70,7 +126,7 @@ def train_local_model(model, data, epochs=10):
             spread_loss = (sim_matrix - identity).mean()
             
             # Reduced Spread Loss weight to 0.05 to allow corrupted variations to clump together securely 
-            loss = loss_mse + (spread_loss * 0.05)
+            loss = loss + (spread_loss * 0.05)
             
             loss.backward()
             optimizer.step()
