@@ -9,15 +9,15 @@ class PatientTokens(BaseModel):
 
 class LinkageRequest(BaseModel):
     """
-    The main request payload for our Zero-Trust architecture. 
-    Node A (Initiator) specifies the tokens and exactly where the Matchmaker should forward them.
-    The Matchmaker acts purely as a stateless routing proxy.
+    The main request payload for our Zero-Trust Star Topology.
+    The Initiator specifies its tokens and a list of target node URLs.
+    The Matchmaker broadcasts to all N target nodes concurrently.
     """
-    # Federated Query: Initiator (Node A) sends its tokens to Matchmaker
+    # Federated Query: Initiator sends its tokens to the Cloud Aggregator
     query: List[PatientTokens]
     
-    # Routing: Matchmaker forwards query to this address (Node B)
-    target_node_url: str
+    # Routing: Matchmaker broadcasts query to every URL in this list
+    target_node_urls: List[str]
 
 class EvaluateQueryRequest(BaseModel):
     """
